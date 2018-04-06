@@ -1,8 +1,8 @@
 Wiki for information about the organization of the SITMUN project which is not specific to any plugin or application.
 
-[[Contact Information|contact-information]]
-[[Governance|governance]]
-[[Versioning]]
+* [[Contact Information|contact-information]]
+* [[Governance|governance]]
+* [[Versioning]]
 
 
 
