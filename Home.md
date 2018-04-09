@@ -3,6 +3,7 @@ Wiki for information about the organization of the SITMUN project which is not s
 * [[Contact Information|contact-information]]
 * [[Governance|governance]]
 * [[Versioning]]
+* [[Project Components|project-components]]
 
 
 
