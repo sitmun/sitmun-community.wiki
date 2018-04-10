@@ -5,6 +5,7 @@ Wiki for information about the organization of the SITMUN project which is not s
 * [[Reglas para el versionado de plugins y aplicaciones|Versioning]]
 * [[Project Components|project-components]]
 * [[Conceptual Model|conceptual-model]]
+* [[Diagrama de Componentes|diagrama-componentes]]
 
 
 
