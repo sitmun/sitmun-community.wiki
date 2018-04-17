@@ -4,7 +4,7 @@ Wiki for information about the organization of the SITMUN project which is not s
 * [[Governance|governance]]
 * [[Reglas para el versionado de plugins y aplicaciones|Versioning]]
 * [[Workflows de Git|git-workflows]]
-* [[Modelo Conceptual|Modelo-Conceptual]]
+* [[Conceptual Model|Conceptual-Model]]
 * [[Diagrama de Componentes|Diagrama-de-Componentes]]
 
 
