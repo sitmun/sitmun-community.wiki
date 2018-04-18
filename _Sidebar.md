@@ -1,3 +1,3 @@
-### Project management
-### Contributing
-### Documentation
+**Project management**
+**Contributing**
+**Documentation**
