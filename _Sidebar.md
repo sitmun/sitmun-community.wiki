@@ -1,5 +1,6 @@
 **Project management**
 * [Contact Information](https://github.com/sitmun/community/wiki/contact-information)
+* [Versioning (es)](https://github.com/sitmun/community/wiki/Versioning)
 
 **Contributing**
 * [How to Collaborate](https://github.com/sitmun/community/wiki/how-to-collaborate)
