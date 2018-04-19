@@ -1,18 +1,6 @@
-Wiki for information about the organization of the SITMUN project which is not specific to any plugin or application.
+## Welcome
 
-### Team:
-* [[Contact Information|contact-information]]
+This Wiki includes information about the organization of the SITMUN project which is not specific to any plugin or application.
 
-### Protocols and policies:
-* [[Governance|governance]]
-* [[Reglas para el versionado de plugins y aplicaciones|Versioning]]
-* [[Workflows de Git|git-workflows]]
-
-### Documentation:
-* [[Conceptual Model|Conceptual-Model]]
-* [[Components Diagram|Components-Diagram]]
-
-### Guides:
-* [[How to build SITMUN project|how-to-build]]
-
+Please refer to the sidebar (on the right) for details.
 
