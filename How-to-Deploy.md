@@ -1,9 +1,9 @@
 ### How to generate local changes and manage local deploys
 1. Once written your changes rebuild the projects respecting their dependencies: firstly plugins and then apps. 
 
-1.1. Plugins: Do gradle build and gradle install
+   1.1. Plugins: Do gradle build and gradle install
 
-1.2. Apps: Do gradle build in order to resolve dependencies and build each project. 
+   1.2. Apps: Do gradle build in order to resolve dependencies and build each project. 
 E.g. Eclipse: "Refresh Gradle Project" in the contextual menu instead of do it manually.
 
 2. Execute de apps running the /src/main/java/Application.java 
@@ -15,13 +15,13 @@ DBMS configuration should be defined in `/src/main/resources/application.yml`. E
 4. (Optional) We recommend a deployment policy based on a docker container. According to this point each app provides a docker configuration file (/src/main/docker/Dockerfile). The Dockerfile define important configution parameters for docker.
 The Dockerfile configuration must be coherent with the docker installation.
 
-4.1. Prerrequisite: Docker installation. See the guide: https://docs.docker.com/install/
+   4.1. Prerrequisite: Docker installation. See the guide: https://docs.docker.com/install/
 
-4.2. Generate the app package running 'gradle bootRepackage'. Then, You obtain the app jar in /build/libs/
+   4.2. Generate the app package running 'gradle bootRepackage'. Then, You obtain the app jar in /build/libs/
 
-4.3. Copy the jar and the dockerfile to the directory of your container
+   4.3. Copy the jar and the dockerfile to the directory of your container
 
-4.4. Once you have a docker installation running, you are able to build the images and run the containers. For instance (according to the current dockerfiles):
+   4.4. Once you have a docker installation running, you are able to build the images and run the containers. For instance (according to the current dockerfiles):
 
 ```
 sudo docker build -t sitmun-admin-app .
