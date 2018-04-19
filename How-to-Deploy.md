@@ -10,7 +10,8 @@ E.g. Eclipse: "Refresh Gradle Project" in the contextual menu instead of do it m
 (By default the apps run over the DBMS H2 that is an in-memory database with no infraestructure dependencies)
 
 3. (Optional) As mentioned in the previous step an H2 instance is launched by default while running each app. However, other DBMS are available.
-DBMS configuration should be defined in `/src/main/resources/application.yml`. Each app provides several configuration profiles as examples in order to configure differents DBMS integrations (`application-h2.yml`, `application-oracle.yml` and `application-postgresql.yml`)
+DBMS configuration should be defined in `/src/main/resources/application.yml`. Each app provides several configuration profiles as examples in order to configure differents DBMS integrations (`application.yml.h2`, `application.yml.oracle` and `application.yml.postgresql`). If you wish to configure a deployment based on oracle, rename the "application.yml.oracle" to "application.yml" and fill the configuration properties.
+
 
 4. (Optional) We recommend a deployment policy based on a docker container. According to this point each app provides a docker configuration file (/src/main/docker/Dockerfile). The Dockerfile define important configution parameters for docker.
 The Dockerfile configuration must be coherent with the docker installation.
