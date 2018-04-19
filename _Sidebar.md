@@ -1,6 +1,7 @@
 **Project management**
 * [Contact Information](https://github.com/sitmun/community/wiki/contact-information)
 * [Versioning (es)](https://github.com/sitmun/community/wiki/Versioning)
+* [Governance](https://github.com/sitmun/community/wiki/governance)
 
 **Contributing**
 * [How to Collaborate](https://github.com/sitmun/community/wiki/how-to-collaborate)
@@ -9,3 +10,5 @@
 * [How to Build](https://github.com/sitmun/community/wiki/how-to-build)
 * [How to Deploy](https://github.com/sitmun/community/wiki/how-to-deploy)
 * [git Workflows (es)](https://github.com/sitmun/community/wiki/git-workflows)
+* [Conceptual Model](https://github.com/sitmun/community/wiki/Conceptual-Model)
+* [Components Diagram](https://github.com/sitmun/community/wiki/Components-Diagram)
