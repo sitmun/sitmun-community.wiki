@@ -49,9 +49,13 @@ Se usarán las mismas reglas para distinguir los SNAPSHOTS de los lanzamientos. 
 In every repository we will use two different strategies to identify which commits correspond to which versions.
 
 - For SNAPSHOT versions, we will use branches. As SNAPSHOT versions are supposed to change during its development, it is natural to use a mechanism that allows to move them from commit to commit. Tags can be moved, but this should be just to fix mistakes. Branches, on the other hand, are perfect for this.
-- For release versions (those which are not SNAPSHOTS), we will use annotated tags. These are not supposed to change (i.e. version 0.1.0 should point at the same commit forever) so tags are the best option. As lightweight tags are supposed to be just temporary or private, we will be using annotated tags.
+- For release versions (those which are not SNAPSHOTS), we will use annotated tags. These are not supposed to change (i.e. version 0.1.0 should point at the same commit forever) so tags are the right choice. As lightweight tags are supposed to be just temporary or private, we will be using annotated tags.
 
+## SNAPSHOTS
+The [workflow of this project](https://github.com/sitmun/community/wiki/git-workflows) is centralized. This means that development is normally done in the master branch of every repository. We will be creating branches to mark the SNAPSHOT versions, but **development will still take place in the master branch**. 
+Taken this into consideration, this is a common example that illustrates the process to be followed:
 
-## GitHub
+- The current version of the repository is `0.1.0-SNAPSHOT`. Someone created a branch named `0.1.0-SNAPSHOT`, pushed it to the GitHub repository, and the latest commit of the master branch is also the latest commit of the `0.1.0-SNAPSHOT` branch.
+- A developer works in its local clone of the repository, in the master branch. She creates commits as she needs. Once she decides to share her changes via 'git push' she will typically update the snapshot branch, so she moves to that branch `git checkout 0.1.0-SNAPSHOT`, merges master with `git merge master`, returns to master `git checkout master` and finally pushes her changes, both in the master branch `git push origin master` and in the snapshot `git push origin 0.1.0-SNAPSHOT`.
 
 
