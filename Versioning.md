@@ -45,7 +45,7 @@ Para las aplicaciones de SITMUN se propone un esquema con números `MAJOR.MINOR.
 
 Se usarán las mismas reglas para distinguir los SNAPSHOTS de los lanzamientos. Por ejemplo, la versión `1.0.0-SNAPSHOT` de la aplicación “Callejero SITMUN” será una versión de desarrollo que puede cambiar de manera imprevisible, mientras que la `1.0.0` es una versión publicada, que ya no debe cambiar sin incrementar también el número de versión.
 
-# How to identify and update version identifiers
+# How to identify and update version identifiers in the Git repositories
 In every repository we will use two different strategies to identify which commits correspond to which versions.
 
 - For SNAPSHOT versions, we will use branches. As SNAPSHOT versions are supposed to change during its development, it is natural to use a mechanism that allows to move them from commit to commit. Tags can be moved, but this should be just to fix mistakes. Branches, on the other hand, are perfect for this.
