@@ -1,10 +1,10 @@
-# Reglas para establecer versiones de aplicaciones y plugins en SITMUN
+# Guidelines for versioning applications and plugins
 
-## Identificadores de versiones para plugins
+## Plugin version identifiers
 
-Los plugins seguirán un esquema de versiones basado en [Semantic Versioning 2.0.0](https://semver.org/) que se aplica en sistemas y componentes que tienen una API pública y encaja bien con la idea de los plugins. Al fin y al cabo los plugins ofrecen una API a los otros plugins y a la aplicación, y los cambios en esta API pueden hacer que los otros dejen de funcionar correctamente.
+Plugins will follow [Semantic Versioning 2.0.0](https://semver.org/), which is applied to systems and components with a public API. This is a good fit for plugins because they offer a public API to the other plugins and applications, and the changes in that public API may break them.
 
-Cada versión de un plugin tendrá un identificador con tres números, `MAJOR.MINOR.PATCH` que se incrementarán así:
+Each version of a plugin will have an identifier with three numbers `MAJOR.MINOR.PATCH` that will increment following these rules:
 
 * El MAJOR cuando se hacen cambios en la API que con incompatibles. Aplicado a los plugins, cuando se hagan cambios que puedan hacer que las aplicaciones que los integran puedan dejar de funcionar correctamente.
 * El MINOR cuando se hacen cambios que son compatibles con las versiones anteriores. Aplicado a los plugins, cuando se hagan cambios que se consideren mejoras y que no deberían hacer que las aplicaciones que los integren dejen de funcionar.
