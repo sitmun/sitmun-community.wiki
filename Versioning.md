@@ -20,19 +20,16 @@ For SITMUN, at least for the initial phases, we will be following a simple schem
 
 * We will use the scheme `MAJOR.MINOR.PATCH-SNAPSHOT` to mark versions which are not for release, and thus subject to change (in fact, in Gradle they are called changing versions). This will be used only for development. For instance, a plugin with version identifier `1.4.1-SNAPSHOT` built today, may be very different from the plugin with version identifier `1.4.1-SNAPSHOT` that was built the previous week.
 * During the development of a plugin, and if considered necessary, the numbers can be incremented following the established rules. For instance, after releasing the version `1.0.0` a bug may be found. It may be fixed working in version `1.0.1-SNAPSHOT` until everything is fine again and it is released with version identifier `1.0.1`. However, to work in a bigger set of changes the version identifier could be `2.0.0-SNAPSHOT`, and while these changes are being done the identifier can be changed to `2.0.1-SNAPSHOT`, `2.1.0-SNAPSHOT` etc. This should not be common in an agile environment oriented towards frequent releases. The objective should be publishing versions with the incremental advances being developed. The developers that depend on the plugin will have to decide if they incorporate those advances by depending on the newer versions, or of they stick to a previous one.
+* Public versions (i.e. releases) will follow the `MAJOR.MINOR.PATCH` schema. Once an artifact (e.g a JAR or WAR file) is published with a version identifier that follows that schema, it can't be changed. Any change in the artifact will require a change in the identifier (following the rules to increment version numbers described above).
 
+An example should help to understand the process:
 
-
-
-* Usaremos el esquema `MAJOR.MINOR.PATCH` para las versiones que se hagan públicas. Una vez se publica un artefacto (p.ej. un fichero JAR o WAR) con una versión así, ese ya no se puede cambiar. Cualquier cambio en el mismo requerirá cambiar el identificador de versión de manera compatible con las reglas establecidas.
-
-Un ejemplo típico ayudará a entender el proceso:
-1. Se crea un nuevo plugin. Se configura su fichero `build.gradle` para que se le asigne el identificador de versión `0.1.0-SNAPSHOT` al publicar el/los artefacto/s generado/s.
-1. Se trabaja en el plugin. Si se van haciendo pequeños cambios al mismo, se sigue usando el identificador `0.1.0-SNAPSHOT`.
-1. Si se hace algún cambio más significativo, se puede incrementar `MINOR` para que los desarrolladores que están integrando el plugin sean conscientes, por ejemplo se pude pasar a `0.2.0-SNAPSHOT`, luego a `0.3.0-SNAPSHOT`, etc. Esto no es imprescindible.
-1. En algún momento se decide que hay una versión del plugin cuya funcionalidad está lo bastante madura para su lanzamiento a falta quizás de algunas pruebas. Se le asigna como identificador `1.0.0-SNAPSHOT`. 
-1. Una vez totalmente probado, integrado en alguna aplicación, pasando los criterios de calidad establecidos etc., se le asigna como id `1.0.0`. A partir de ahí ya no se pueden introducir y publicar cambios sin cambiar el número de versión. La versión `1.0.0` de ese plugin siempre será como está en ese momento.
-1. Luego conforme se comience a trabajar en mejoras más o menos pequeñas o correcciones de errores, se van asignando nuevos identificadores siguiendo las reglas, por ejemplo `1.1.0-SNAPSHOT` o `1.0.1-SNAPSHOT`, y se continúa con el desarrollo.
+1. You create a new plugin. In its `build.gradle` file you give it a version identifier like `0.1.0-SNAPSHOT`.
+1. You work in the plugin. While you keep doing small changes, you keep the same version identifier `0.1.0-SNAPSHOT`.
+1. If you make a bigger change, you can increase MINOR so the developers that integrate that plugin know that there has been a bigger change. You can go to `0.2.0-SNAPSHOT`, then to `0.3.0-SNAPSHOT`, etc. This is not required.
+1. Once you decide that the plugin is almost ready to be released you give it the identifier `1.0.0-SNAPSHOT`.
+1. Once it has been thoroughly tested and quality checked, you give it the identifier `1.0.0`. Any further change will require a change in the version identifier. The number `1.0.0` will always identify the plugin in its present state.
+1. And when you start working in improvements or fixes, you give it a new number following the rules, for instance `1.1.0-SNAPSHOT`, and you continue with the development.
 
 ## Identificadores de versiones para aplicaciones
 Asignar identificadores a las aplicaciones para usuarios finales puede ser, en principio, más simple que para los componentes con API públicas, porque las aplicaciones para usuarios finales no son dependencias para otro software. Esto hace que el Semantic Versioning no tenga demasiado sentido para ellas.
