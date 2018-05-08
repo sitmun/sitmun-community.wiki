@@ -4,13 +4,13 @@
 
 Plugins will follow [Semantic Versioning 2.0.0](https://semver.org/), which is applied to systems and components with a public API. This is a good fit for plugins because they offer a public API to the other plugins and applications, and the changes in that public API may break them.
 
-Each version of a plugin will have an identifier with three numbers `MAJOR.MINOR.PATCH` that will increment following these rules:
+Each version of a plugin will have an identifier with three numbers `MAJOR.MINOR.PATCH` that will increment following these rules (for more details check the Semantic Versioning 2.0.0 specification](https://semver.org/)):
 
-* El MAJOR cuando se hacen cambios en la API que con incompatibles. Aplicado a los plugins, cuando se hagan cambios que puedan hacer que las aplicaciones que los integran puedan dejar de funcionar correctamente.
-* El MINOR cuando se hacen cambios que son compatibles con las versiones anteriores. Aplicado a los plugins, cuando se hagan cambios que se consideren mejoras y que no deberían hacer que las aplicaciones que los integren dejen de funcionar.
-* El PATCH cuando se hacen cambios que son compatibles con las versiones anteriores y solo son correcciones de errores.
+* The MAJOR is increased when you make changes to the API that make it incompatible. For plugins this means changes that can make the applications that integrate them to stop working correctly.
+* The MINOR is increased when you make changes to the API that are compatible. For plugins this means changes that are considered improvements that will not cause problems with the applications that integrate them.
+* The PATCH is increased when you make changes that are both compatible and just bug fixes.
 
-Los números para MAJOR, MINOR  y PATCH deben ser enteros no negativos y no pueden tener ceros a la izquierda. Cada elemento debe incrementarse numéricamente. Por ejemplo `1.9.0` -> `1.10.0` -> `1.11.0` -> `1.11.1` etc.
+The numbers for MAJOR, MINOR and PATCH must be non-negative integers without leading zeroes. Each element must increase numerically. For instance: `1.9.0` -> `1.10.0` -> `1.11.0` -> `1.11.1` etc.
 
 La versión inicial comienza con MAJOR 0, típicamente con `0.1.0`. Es habitual mantener un ritmo rápido de cambios en la versión `0.x.y`. La versión `1.0.0` define la primera API pública y a partir de ahí el ritmo de cambios incompatibles (es decir que requieran incrementar MAJOR) debería ser más contenido.
 
