@@ -4,7 +4,7 @@
 
 Plugins will follow [Semantic Versioning 2.0.0](https://semver.org/), which is applied to systems and components with a public API. This is a good fit for plugins because they offer a public API to the other plugins and applications, and the changes in that public API may break them.
 
-Each version of a plugin will have an identifier with three numbers `MAJOR.MINOR.PATCH` that will increment following these rules (for more details check the Semantic Versioning 2.0.0 specification](https://semver.org/)):
+Each version of a plugin will have an identifier with three numbers `MAJOR.MINOR.PATCH` that will increment following these rules (for more details check the [Semantic Versioning 2.0.0 specification](https://semver.org/)):
 
 * The MAJOR is increased when you make changes to the API that make it incompatible. For plugins this means changes that can make the applications that integrate them to stop working correctly.
 * The MINOR is increased when you make changes to the API that are compatible. For plugins this means changes that are considered improvements that will not cause problems with the applications that integrate them.
