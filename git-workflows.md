@@ -1,9 +1,12 @@
-# Workflows de Git en SITMUN
-Puesto que Git es una herramienta muy flexible que se pueda usar de muchas formas, con el tiempo se han ido estableciendo algunos workflows comunes, como el [workflow centralizado](http://www.rubenbejar.com/2018/03/git-workflows-centralizado/), el workflow con gestor de integración —también llamado [forking workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)— o el [gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow). 
+# Git workflows in SITMUN
 
-Cada uno de estos workflows tiene ventajas en inconvenientes, que dependen del tipo de proyecto, de los desarrolladores participantes y de los objetivos del proyecto. Además de estas tres circunstancias, hay que tener en cuenta que Git es una herramienta que está en la intersección entre el desarrollo de software, las operaciones —despliegue y monitorización del sistema, respuesta a incidencias en producción etc.— y la gestión de proyectos, con lo que se hace necesario examinar los workflows considerando también estos tres puntos de vista para elegir el más adecuado en cada caso. El proyecto SITMUN bajo en su estado actual tiene pues una serie de características que hay que considerar para elegir un workflow.
+Git is a flexible tool that allows for many different workflows. A number of them are the most frequent and have been described, such as the [centralized workflow](https://www.atlassian.com/git/tutorials/comparing-workflows#centralized-workflow), the [forking workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow) or [gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow). 
 
-Es un sistema de información geográfica desarrollado con tecnologías actuales pero maduras, importante integración de diversos componentes y servicios estandarizados, base de datos relacional, dos lenguajes de programación y un diseño arquitectural tipo cliente-servidor de tres niveles con cierta complejidad añadida por la necesidad de combinar plugins. 
+All of these workflows have advantages and disadvantages. These depend on the kind of project, the developers and the objectives. Besides these circumstances, Git is a tool in the intersection among software development, software operations and project management. This makes it necessary to examine the workflows taking into consideration also these three points of view. 
+
+SITMUN, at least in its present state, has a number of characteristics which are important to select a Git workflow. It is a geographic information system developed with current, but mature, technologies, an important integration of standard components and services, relational database, two programming languages and a three-tier client-server architectural style with a certain extra complexity due to the necessity to include plugins.
+
+
 
 Aunque inicialmente el equipo de desarrollo es pequeño y está bien integrado, a corto y medio plazo se plantea incorporar más personas de distintas organizaciones, y en algún momento se espera llegar a una dinámica en la que se pueden incluir contribuciones pequeñas de manera puntual, dada su naturaleza como software libre.
 
