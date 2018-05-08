@@ -39,14 +39,13 @@ From the end-user perspective, the version number does not matter much. This is 
 
 The version number of an application is more interesting for the people in operations: system administration, monitoring, incident response, user support etc. It is also interesting for the developers, specially in circumstances where different versions are deployed simultaneously in different organizations, and there are some bugs which are specific in some of these versions. In any case, the most important thing is to have unique identifiers for the versions. These identifiers do not need to follow a complex or well-known numbering scheme.
 
+For the SITMUN applications, we propose to follow a scheme with numbers `MAJOR.MINOR.PATCH` (it is common) with the same criteria to increase each number:
 
-Para las aplicaciones de SITMUN se propone un esquema con números `MAJOR.MINOR.PATCH` (por similitud con Semantic Versioning, y por ser de uso extendido) con los siguientes criterios para incrementar cada número:
+* MAJOR is increased when the deployment of that version may require changes in its environment, or when the final users will perceive an important change.
+* MINOR is increased when the deployment of that version should be automatic and in the same environment that the previous version, and when the final users will not perceive important changes.
+* PATCH is increased if only some bugs have been fixed and there is no need to increase the MINOR or the MAJOR.
 
-* El MAJOR se incrementa cuando el despliegue de esa versión pueda requerir cambios en el entorno, o bien cuando los usuarios finales vayan a percibir un cambio importante.
-* El MINOR se incrementa cuando el despliegue de esa versión debería producirse de manera automática y en el mismo entorno en el que esté la versión anterior, y cuando los usuarios finales no vayan a percibir grandes cambios en la aplicación.
-* El PATCH se incrementa cuando solo se han corregido errores y no hay necesidad de incrementar el MINOR ni el MAJOR.
-
-Se usarán las mismas reglas para distinguir los SNAPSHOTS de los lanzamientos. Por ejemplo, la versión `1.0.0-SNAPSHOT` de la aplicación “Callejero SITMUN” será una versión de desarrollo que puede cambiar de manera imprevisible, mientras que la `1.0.0` es una versión publicada, que ya no debe cambiar sin incrementar también el número de versión.
+The same rules that for plugins will be followed to differentiate SNAPSHOTS and releases. For instance, version `1.0.0-SNAPSHOT`of the "SITMUN Street Map" application is a development version that can change in unforeseen ways, while version `1.0.0` is a public release, and it must not change.
 
 # How to create and update version identifiers in the Git repositories
 In every repository we will use two different strategies to identify which commits correspond to which versions.
