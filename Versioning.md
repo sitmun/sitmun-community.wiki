@@ -31,12 +31,14 @@ An example should help to understand the process:
 1. Once it has been thoroughly tested and quality checked, you give it the identifier `1.0.0`. Any further change will require a change in the version identifier. The number `1.0.0` will always identify the plugin in its present state.
 1. And when you start working in improvements or fixes, you give it a new number following the rules, for instance `1.1.0-SNAPSHOT`, and you continue with the development.
 
-## Identificadores de versiones para aplicaciones
-Asignar identificadores a las aplicaciones para usuarios finales puede ser, en principio, más simple que para los componentes con API públicas, porque las aplicaciones para usuarios finales no son dependencias para otro software. Esto hace que el Semantic Versioning no tenga demasiado sentido para ellas.
+## Application version identifiers
 
-Desde la perspectiva de los usuarios finales, el número de versión no importa mucho, sobre todo en aplicaciones que se actualizan con cierta frecuencia y/o sin que ellos tengan que intervenir, como el tipo de aplicaciones web de SITMUN. Tampoco importa mucho para este proyecto el uso de los identificadores de versiones como herramientas publicitarias o de marketing.
+Giving version numbers to end-user applications can be simpler than giving them to components with public APIs, because the end-user applications are not dependencies for other software components. This is the reason why Semantic Versioning does not make much sense for them.
 
-El número de versión de una aplicación es más interesante para las personas que realizan las operaciones: administración del sistema, monitorización, respuesta a incidencias, soporte a usuarios etc. También es de interés para los desarrolladores, sobre todo en circunstancias en las que haya desplegadas simultáneamente versiones distintas de las aplicaciones y, por ejemplo, haya que resolver bugs que son específicos de alguna de estas versiones. En cualquier caso lo más importante es que haya identificadores únicos para las versiones, no hace falta que estos sigan un esquema muy complejo o con un significado bien definido como es el caso de Semantic Versioning.
+From the end-user perspective, the version number does not matter much. This is specially so in applications which are updated frequently, possibly without the direct intervention of the end-user. Web applications, like those in SITMUN, are a common example of this situation. For this project, the use of version identifiers as marketing tools is not important either.
+
+The version number of an application is more interesting for the people in operations: system administration, monitoring, incident response, user support etc. It is also interesting for the developers, specially in circumstances where different versions are deployed simultaneously in different organizations, and there are some bugs which are specific in some of these versions. In any case, the most important thing is to have unique identifiers for the versions. These identifiers do not need to follow a complex or well-known numbering scheme.
+
 
 Para las aplicaciones de SITMUN se propone un esquema con números `MAJOR.MINOR.PATCH` (por similitud con Semantic Versioning, y por ser de uso extendido) con los siguientes criterios para incrementar cada número:
 
