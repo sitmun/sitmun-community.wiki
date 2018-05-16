@@ -16,7 +16,7 @@ git clone https://github.com/sitmun/sitmun-plugin-core.git
 git clone https://github.com/sitmun/sitmun-territorial-app.git
 git clone https://github.com/sitmun/sitmun-admin-app.git
 ```
-2. At this point you can build any repository in your computer by running its `./build-scripts/build-local.sh`. You do not need to clone every repository for this to work. The dependencies will be pulled automatically from GitHub and Maven Central as needed. After a successful build, a SonarQube static analysis will be tried. It will fail unless you have been given permission to use the SonarCloud instance of this project. **TODO: Explain how to configure this to work**
+2. At this point you can build any repository in your computer by running its `./build-scripts/build-local.sh` (it is important that you run that script as is shown, from the directory that contains the file `.travis.yml`). You do not need to clone every repository for this to work. The dependencies will be pulled automatically from GitHub and Maven Central as needed. After a successful build, a SonarQube static analysis will be tried. It will fail unless you have been given permission to use the SonarCloud instance of this project. **TODO: Explain how to configure this to work**
 1. Import each repositories as a project in your IDE.
 E.g. Eclipse: Import > General > Import from Folder or Archive
 1. Obtain dependencies with Gradle.
