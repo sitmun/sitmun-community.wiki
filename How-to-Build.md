@@ -1,5 +1,5 @@
 ### Prerequisites
-* Java 1.8
+* Java 1.8 (required both by the code of the application and by current versions of Gradle)
 * Git
 
 #### Convenient, but not really essential
