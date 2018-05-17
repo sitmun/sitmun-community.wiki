@@ -1,7 +1,7 @@
 **Project management**
 * [Contact Information](https://github.com/sitmun/community/wiki/contact-information)
 * [Governance](https://github.com/sitmun/community/wiki/governance)
-* [[Task Management]]
+* [Task management](https://github.com/sitmun/community/wiki/Task-Management)
 
 **Contributing**
 * [How to Collaborate](https://github.com/sitmun/community/wiki/how-to-collaborate)
