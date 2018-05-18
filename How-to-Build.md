@@ -1,5 +1,5 @@
 ### Prerequisites
-* Java 1.8 (required both by the code of the application and by current versions of Gradle)
+* Java 1.8 (required both by the code of the application and by current versions of Gradle). The environment variable `JAVA_HOME` must be properly set.
 * Git
 
 #### Convenient, but not really essential
