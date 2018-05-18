@@ -18,7 +18,10 @@ There are repositories for plugins (`plugin` appears in the name) and applicatio
 1. At this point you can build any repository in your computer by running its `./build-scripts/build-local.sh` (it is important that you run that script as is shown, from the directory that contains the file `.travis.yml`). You do not need to clone every repository for this to work. The dependencies will be pulled automatically from GitHub and Maven Central as needed. 
 1. After a successful build, a SonarQube static analysis will be tried. It will fail unless you have been given permission to use the SonarCloud instance of this project. For this to work, go to [How to Collaborate](https://github.com/sitmun/community/wiki/how-to-collaborate) and follow the instructions related to Sonar Cloud. 
     1. As a quick summary, you need a Sonar Cloud account (you can use your GitHub account) and an owner of the SITMUN organization in Sonar Cloud must add you to that organization. Then you can go to your [Sonar Cloud Account Security Configuration](https://sonarcloud.io/account/security) generate a token, and put that token in a text file in `$HOME/.gradle/gradle.properties` (create it if it does not exist) by adding a line like this one: `systemProp.sonar.login=LONG_CHAR_STRING_THAT_IS_YOUR_SONARCLOUD_TOKEN`.
-1. Import each repositories as a project in your IDE.
+
+If you want to develop with an IDE (**TODO**: complete and fix this):
+
+1. Import each repository as a project in your IDE.
 E.g. Eclipse: Import > General > Import from Folder or Archive
 1. Obtain dependencies with Gradle.
 E.g. Eclipse: 'Add gradle nature' in the contextual menu of your project. Automatically dependencies will be resolved
