@@ -10,6 +10,14 @@ This organization is very similar the Kanban template provided by GitHub, with t
 
 # Issues
 
-# Agile / Scrum
+# Agile task management
+This project understands that there is not such a thing as *the* Scrum process (much less *the* Kanban process). Each team and project must develop their own approximations to these agile methods. We will start with the essential elements of Scrum and Kanban (Scrumban if you like), knowing in advance that they will have to be adapted as the project goes on. 
+
+Taking this into consideration, here is how the main Scrum/Kanban artifacts will be implemented with the tools provided by Github for the repository boards:
+
+- **Product Backlog:** issues which are not opened and not assigned neither to a milestone nor to a person are the product backlog items. These items may be estimated and prioritized (**TO-DO: decide if and how to express that in the issues**).
+- **Sprints / Milestones:** although we will not be having Scrum sprints (they are too rigid for a project like this, where the rate of development will be variable), it is good to have some short-term (or medium-term) objectives. We will be using milestones for this. Issues assigned to a milestone can be considered part of that "sprint" backlog.
+- **Sprint/Project Board**: we will not be having sprint boards. We will have a project board (the one assigned to the repository in GitHub), which is closer to Kanban than to Scrum. These are the repository boards described above.
+
 
 # General process
