@@ -43,7 +43,7 @@ E.g. Eclipse: 'Add gradle nature' in the contextual menu of your project. Automa
 # Some potential problems and solutions
 ## Running build-script.sh fails, saying that it cannot find .gradlew
 The error message may include something like `./gradlew: No such file or directory`.
-The solution is running build-script.sh from the root of the repository, the same directory that contains the `.travis.yml` file, as `./build-scripts/build-local.sh`.
+The solution is running `build-script.sh` from the root of the repository, the same directory that contains the `.travis.yml` file, as `./build-scripts/build-local.sh`.
 
 ## Fails the execution of the sonarqube task
 The error message may include something like `Execution failed for task: ':sonarqube'`.
