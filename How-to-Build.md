@@ -50,7 +50,7 @@ The error message may include something like `Execution failed for task: ':sonar
 The build has finished successfully, but it has not been able to make the static code analysis in SonarCloud. Following the instructions above regarding how to configure an user and a security token for SonarCloud should fix this.
 
 ## The build fails because a :test failed because of Tomcat
-There will be an exception oke this one: 
+There will be an exception like this one: 
 ```
 org.sitmun.plugin.core.annotation.SitmunApplicationTests > createsSpringApplication FAILED
       org.springframework.boot.context.embedded.tomcat.ConnectorStartFailedException at SitmunApplicationTests.java:10` 
