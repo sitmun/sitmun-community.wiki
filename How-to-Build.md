@@ -40,3 +40,19 @@ E.g. Eclipse: 'Add gradle nature' in the contextual menu of your project. Automa
 1. Execute the apps running the /src/main/java/Application.java 
 (By default the apps run over the DBMS H2 that is an in-memory database with no infrastructure dependencies) 
 
+# Some potential problems and solutions
+## Running build-script.sh fails, saying that it cannot find .gradlew
+The error message may include something like `./gradlew: No such file or directory`.
+The solution is running build-script.sh from the root of the repository, the same directory that contains the `.travis.yml` file, as `./build-scripts/build-local.sh`.
+
+## Fails the execution of the sonarqube task
+The error message may include something like `Execution failed for task: ':sonarqube'`.
+The build has finished successfully, but it has not been able to make the static code analysis in SonarCloud. Following the instructions above regarding how to configure an user and a security token for SonarCloud should fix this.
+
+## The build fails because a :test failed because of Tomcat
+There will be an exception oke this one: 
+```
+org.sitmun.plugin.core.annotation.SitmunApplicationTests > createsSpringApplication FAILED
+      org.springframework.boot.context.embedded.tomcat.ConnectorStartFailedException at SitmunApplicationTests.java:10` 
+```
+The embedded Tomcat fails to start, most probably because there is a server in the machine using the same port. This port is by default the 8080. To prevent this problem, you can set up the `SERVER_PORT` environment variable to another port, as explained above.
