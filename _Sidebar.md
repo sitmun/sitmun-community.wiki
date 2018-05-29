@@ -12,4 +12,4 @@
 * [Versioning](https://github.com/sitmun/community/wiki/Versioning)
 * [Git Workflows](https://github.com/sitmun/community/wiki/git-workflows)
 * [Conceptual Model](https://github.com/sitmun/community/wiki/Conceptual-Model)
-* [Architecture and Design Diagrams](https://github.com/sitmun/community/wiki/Technology-Infraestructure)
+* [Architecture and Design Diagrams](https://github.com/sitmun/community/wiki/Architecture-and-Design-Diagrams)
