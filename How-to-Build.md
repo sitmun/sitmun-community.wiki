@@ -19,7 +19,7 @@ Spring boot applications can externalize its configuration for the same code to 
 
 # How to build the project
 1. Clone the repositories of SITMUN that you want.
-There are repositories for plugins (`plugin` appears in the name) and applications (`app` appears in the name). Applications and plugins have dependencies on each other as shown in the [components diagram](https://github.com/sitmun/community/wiki/Components-Diagram). If you wanted to clone every repository you could do this:
+There are repositories for plugins (`plugin` appears in the name) and applications (`app` appears in the name). Applications and plugins have dependencies on each other as shown in the [packages and libraries diagram](https://github.com/sitmun/community/wiki/Architecture-and-Design-Diagrams). If you wanted to clone every repository you could do this:
     ```
     git clone https://github.com/sitmun/sitmun-plugin-demo.git
     git clone https://github.com/sitmun/sitmun-plugin-core.git
