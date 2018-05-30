@@ -17,6 +17,8 @@ Spring boot applications can externalize its configuration for the same code to 
 * IDE: Eclipse, IntelliJ, other.
 * Gradle. This should not really be necessary. You should use the Gradle Wrapper in the repositories instead, as [recommended](https://docs.gradle.org/current/userguide/gradle_wrapper.html).
 
+**PENDING: Explain how to launch the build within an IDE**
+
 # How to build the project
 1. Clone the repositories of SITMUN that you want.
 There are repositories for plugins (`plugin` appears in the name) and applications (`app` appears in the name). Applications and plugins have dependencies on each other as shown in the [components diagram](https://github.com/sitmun/community/wiki/Components-Diagram). If you wanted to clone every repository you could do this:
