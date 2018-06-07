@@ -2,6 +2,7 @@
 * [Contact Information](https://github.com/sitmun/community/wiki/contact-information)
 * [Governance](https://github.com/sitmun/community/wiki/governance)
 * [Task management](https://github.com/sitmun/community/wiki/Task-Management)
+* [[Definition of Done]]
 
 **Contributing**
 * [How to Collaborate](https://github.com/sitmun/community/wiki/how-to-collaborate)
