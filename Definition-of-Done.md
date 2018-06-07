@@ -3,5 +3,6 @@ The definition of done is, essentially, a checklist to make sure that the user s
 
 # Definition of done
 
-*  The code is ...
-* 
+* The code is ...
+* If the user story has a GUI part, it is responsive. **TO DO: clarify how this will be checked**
+* The text that the users see is multilingual, and at least it is available in English, Spanish, Catalan and Aranese. This list of languages reflects the current requirements, and may be different in the future, or even for different applications and plugins.
