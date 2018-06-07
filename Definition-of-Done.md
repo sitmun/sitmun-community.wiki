@@ -3,7 +3,8 @@ The definition of done is, essentially, a checklist to make sure that the user s
 
 The definition of done may be more relaxed at the beginning of a project, but this should be a temporary situation. A weak definition of done is at the root of much technical debt.
 
-# Definition of done
+# Definition of done (common)
+This is the checklist that should be applied to every application and plugin in SITMUN before considering that the user stories are properly done. We will probably have son additional checks for some specific applications or plugins that have some particular non-functional requirements.
 
 * The code is ... **TO DO: link to, or explain here, the different quality requirements of the code in this project**
 * If the user story has a GUI:
