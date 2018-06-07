@@ -1,9 +1,11 @@
 # What is this?
 The definition of done is, essentially, a checklist to make sure that the user stories and other product backlog items are "really done". Really done means that they fulfill their acceptance criteria and the quality requirements of the project. Each user story will have different acceptance criteria, mostly related to their functionality, but the quality requirements, typically the non-functional aspects, will be common to many user stories. That is a good reason to capture them just once, in the definition of done, and to make sure that they are checked before considering any user story to be really done.
 
+The definition of done may be more relaxed at the beginning of a project, but this should be a temporary situation. A weak definition of done is at the root of much technical debt.
+
 # Definition of done
 
-* The code is ...
+* The code is ... **TO DO: link to, or explain here, the different quality requirements of the code in this project**
 * If the user story has a GUI:
     * It is responsive. **TO DO: clarify how this will be checked**
     * It works properly in common browsers and devices **TO DO: clarify how this will be checked**
