@@ -2,6 +2,16 @@
 
 It is crucial to have **someone who represents the interest of the clients, users, and other stakeholders**, who is easily accessible and who is able to take decisions. The longer it takes to solve the many small and not so small doubts that the developers may have, the less agile the process will be. This role is called the "product owner" in Scrum and the "customer", or sometimes "on site customer", in extreme programming. For this project we have chosen the term **spokesperson**, to emphasize that the product development is currently funded by, and designed for, a network of participants. There may be several spokespersons, but they should be coordinated and at least one of them should always be accessible. The current spokespersons and the preferred ways to contact them should always be in the [governance and roles](https://github.com/sitmun/community/wiki/Governance) section of this wiki. Besides this, they should also be monitoring regularly the Gitter of the project, both the [lobby](https://gitter.im/Sitmun/Lobby) and the [private](https://gitter.im/Sitmun/Privado) rooms.
 
+The other essential role is the development team (e.g. the Scrum team). In a project like this one, with developers spatially distributed and not many chances that a long-lived development team will ever exist, it is not easy to form and keep proper agile teams. Take thus the next proposal just as an initial way to organize the developers and not as a constraint, and expect changes as soon as the project grows and evolves:
+
+* **Core development team**. Besides contributing to the development and maintenance of the main structures of the system (core architecture and frameworks, data models, APIs...), they must also be responsible for the build infrastructure, quality controls etc. Only developers with at least some experience in the project should be in this team. They have write access to the code repositories. They will review the pull requests made by the development team.
+
+* **Development team**. This is composed by the developers which are being paid for working in the project, as well as for other developers who have made enough contributions in the past. They should be allowed to have a great deal of autonomy as long as they follow the procedures and quality tests established. However, they will not have write access to the respositories, and their contributions will have to be integrated via pull requests which be reviewed by someone in the core development team.
+
+* **Other contributors**. These are developers that make some small, not frequent contributions to the project. They will typically contact the project via the issues or the Gitter rooms, and their contributions will be proposed via pull requests and reviewed before they are accepted.
+
+The core team and the development team should be kept updated in the [governance and roles](https://github.com/sitmun/community/wiki/Governance) page.
+
 # Backlogs and boards
 
 # Inspection and adaption
