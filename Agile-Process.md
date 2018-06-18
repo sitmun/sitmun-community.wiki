@@ -6,10 +6,8 @@ It is crucial to have **someone who represents the interest of the clients, user
 
 # Inspection and adaption
 
-# Sprints
+# Sprints, releases and WIP limits
 
 # Continuous improvement
-
-# WIP limits
 
 # Tools
