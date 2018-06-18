@@ -1,4 +1,8 @@
 # Governance
 # Roles
 
-* Spokespersons: **TO DO: name the people that fulfill this role, and their contact information (besides Gitter)**.
+**TO DO: name the people that fulfill these roles, and their contact information**. 
+
+* Spokespersons: 
+* Core development team:
+* Development team:
