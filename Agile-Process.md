@@ -8,7 +8,7 @@ The other essential role is the development team (e.g. the Scrum team). In a pro
 
 * **Development team**. This is composed by the developers which are being paid for working in the project, as well as for other developers who have made enough contributions in the past. They should be allowed to have a great deal of autonomy as long as they follow the procedures and quality tests established. However, they will not have write access to the respositories, and their contributions will have to be integrated via pull requests which be reviewed by someone in the core development team.
 
-* **Other contributors**. These are developers that make some small, not frequent contributions to the project. They will typically contact the project via the issues or the Gitter rooms, and their contributions will be proposed via pull requests and reviewed before they are accepted.
+* **Other contributors**. As the project grows, there may be some developers that make some small, not frequent contributions to the project. They will typically contact the project via the issues or the Gitter rooms, and their contributions will be proposed via pull requests and reviewed before they are accepted. Proper procedures may be needed to be defined if this becomes frequent.
 
 The core team and the development team should be kept updated in the [governance and roles](https://github.com/sitmun/community/wiki/Governance) page.
 
