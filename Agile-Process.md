@@ -12,7 +12,8 @@ The other essential role is the development team (e.g. the Scrum team). In a pro
 
 The core team and the development team should be kept updated in the [governance and roles](https://github.com/sitmun/community/wiki/Governance) page.
 
-# Backlogs and boards
+# Backlogs, boards and task management
+Task management is described in detail [on its own page](https://github.com/sitmun/community/wiki/Task-Management) in the wiki. As a quick summary, the current process follows a mix of Scrum and Kanban ideas. There is a project board with cross-cutting concerns, and a board for every application and plugin in development. The boards for applications and plugins are automated and connected to the issue tracker, so they are generally managed from there. The project board is essentially not automated, and the cards that represent the tasks will be processed by hand.
 
 # Inspection and adaption
 
