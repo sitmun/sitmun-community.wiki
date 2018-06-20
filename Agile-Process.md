@@ -15,10 +15,13 @@ The core team and the development team should be kept updated in the [governance
 # Backlogs, boards and task management
 Task management is described in detail [on its own page](https://github.com/sitmun/community/wiki/Task-Management) in the wiki. As a quick summary, the current process follows a mix of Scrum and Kanban ideas. There is a project board with cross-cutting concerns, and a board for every application and plugin in development. The boards for applications and plugins are automated and connected to the issue tracker, so they are generally managed from there. The project board is essentially not automated, and the cards that represent the tasks will be processed by hand.
 
-# Inspection and adaption
+# Release planning
+At this moment, we lack the information required (e.g. budget availability) to take many decisions regarding the release planning. However, we can set up certain initial steps:
 
-# Sprints, releases and WIP limits
+* An agile release plan should provide a high level view of the dates of the next releases of the product, and the features that should be done for those releases. The agile principles are usually best applied if there is some flexibility with the features while keeping strict release dates. It is also possible to be more strict with the features and more flexible with the dates, although this is less agile. As a reminder, no flexibility means no agility.
+* Releases will be divided in milestones. Each milestone will be completed in an iteration (sprint) of the project. These iterations will not be strictly timeboxed because the characteristics of the project make it very difficult to do so. However, they should have a target date and adding new issues (tasks) to a milestone in the middle of its sprint should be done with care.
 
-# Continuous improvement
+
+# Inspection, adaption and continuous improvement
 
 # Tools
