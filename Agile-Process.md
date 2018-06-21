@@ -30,6 +30,17 @@ As in Scrum, there should be a meeting before the sprint for the next milestone 
 During the execution of the sprint, it is important to make some opportunistic grooming of the next milestones: reviewing, refining, estimating, clarifying etc. and temporarily assigning issues to the remaining milestones in the current release. This will make it easier to plan the next sprint, but it will also provide a clearer and truer picture of the release plan.
 
 # Inspection, adaptation and continuous improvement
-Things known: timeboxing sprints (or set up other ways to limit WIP), independent development of plugins (i.e. with their own release planning)..., shorter releases and milestones/sprints
+Embracing the change as an opportunity, an important trait of agile processes, requires to make it easier to adapt to changing circumstances (requirements, environment, people...). This means, roughly, to have opportunities to know the current state of things (inspection), and to be flexible enough to make changes in accordance to change (adaptation) in a continuous basis (continuous improvement). All this both in the software being developed and in the processes being followed.
 
-# Tools
+The essential artifacts and activities related to this are:
+
+* The project boards and the issue trackers allow to inspect the current status of the development. There are also other, more detailed and technical sources of information such as the commits in the repositories, the status in the continuous integration servers, the quality checks in the static code analyzers etc.
+* In Scrum there are two activities, meetings, after each sprint: a review, that allows inspection and adaptation regarding the product, and the retrospective, which allows for the improvement of the process. Given the characteristics of this project, after a milestone has been completed there should be at least one meeting, typically non physical, that takes into consideration both the product and the process (lets call it reviewspective). If those reviewspectives start to become too long, separating both aspects should be considered.
+* Opportunistic inspection and adaptation is important. If a problem can be easily fixed after detecting it, do not wait. If the chats or the comments in the issues point out specific problems with the design of the system, the build process or whatever, note it down for the next reviewspective.
+
+## Known issues
+At this point, there are certain known issues with the process that probably will have to evolve soon. These should be taken into consideration soon, as the project goes on:
+
+* Timeboxing: if the milestone dates are not strict, the release dates will suffer. Timeboxing the sprints is important, and should be done as soon as the project and the developers are ready for it.
+* Taking into consideration independent releases for the plugins: the current process assumes that the plugins are developed as part of the applications. This makes sense at the beginning of the project, but it will not be always so.
+* Definition of done: a weak definition of done means technical debt and less quality. However, there are circumstances where some technical debt is acceptable. Make sure to have always a definition of done aligned with the objectives of the project and the currently available developers and resources.
