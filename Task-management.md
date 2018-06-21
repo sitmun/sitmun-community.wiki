@@ -16,7 +16,7 @@ We understand that there is not such a thing as *the* Scrum process (much less *
 Taking this into consideration, here is how the main Scrum/Kanban artifacts will be implemented with the tools provided by Github for the repository boards:
 
 - **Product Backlog:** issues associated to a project which are open but not assigned neither to a milestone nor to a person are the product backlog items. These items may be estimated and prioritized (**TO-DO: decide if and how to express that in the issues**).
-- **Sprints / Milestones:** although we will not be having Scrum sprints (they are too rigid for a project like this, where the rate of development will be variable), it is good to have some short-term (or medium-term) objectives. We will be using milestones for this. Issues which are open and assigned to a milestone can be considered part of that "sprint" backlog.
+- **Sprints / Milestones:** although we will not be having timeboxed and all the same length Scrum sprints (they are too rigid for a project like this, where the rate of development will be variable), it is good to have some short-term (or medium-term) objectives. We will be using milestones for this. Issues which are open and assigned to a milestone can be considered part of that sprint backlog.
 - **Sprint / Project Board**: we will not be having sprint boards. We will have a project board (the one assigned to the repository in GitHub), which is closer to Kanban than to Scrum. These are the repository boards described above.
 
 
@@ -27,6 +27,11 @@ Taking this into consideration, here is how the main Scrum/Kanban artifacts will
     * A responsible should check the Backlog column of the community project board, and move those issues that belong to an application or plugin to those repositories.
 * **Sprint / milestone planning**: create a milestone in the application or plugin repository. Give it a due date, unless there is a better way to determine if that milestone is finished. Select items from the product backlog and assign them to the milestone.
 * **Sprint execution**: assign open issues with a milestone to some developer and move it to the "In progress" column. When an issue is finished, close it (it will move automatically to the Done column of the board).
+
+An issue, generally a feature or a bug fix, is finished if, both:
+
+* It is accepted by one of the spokespersons (see <https://github.com/sitmun/community/wiki/Agile-Process#roles>).
+* It passes the quality checks described in the [definition of done](https://github.com/sitmun/community/wiki/Definition-of-Done).
  
 Remember that, generally speaking, the project boards of the repositories provide a view on the issues created for that repository plus, maybe, some additional cards. They are not a totally different artifact, they are just a different way to show the status of the issues.
 
