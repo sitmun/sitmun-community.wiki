@@ -1,0 +1,5 @@
+# Communications
+The project uses Gitter for its internal communications. You can go the project [lobby](https://gitter.im/Sitmun/Lobby) and [private](https://gitter.im/Sitmun/Privado) rooms.
+
+# Contact information
+If you need to contact with specific people or organizations, the [Governance and Roles wiki page](https://github.com/sitmun/community/wiki/governance) should have the most up-to-date information.
