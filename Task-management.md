@@ -15,7 +15,8 @@ We understand that there is not such a thing as *the* Scrum process (much less *
 
 Taking this into consideration, here is how the main Scrum/Kanban artifacts will be implemented with the tools provided by Github for the repository boards:
 
-- **Product Backlog:** issues associated to a project which are open but not assigned neither to a milestone nor to a person are the product backlog items. These items may be estimated and prioritized (**TO-DO: decide if and how to express that in the issues**).
+- **Product Backlog:** issues associated to a project which are open but not assigned neither to a milestone nor to a person are the product backlog items. These items may be estimated and prioritized.
+&#x1F534;**TO-DO: decide if and how to express that in the issues**&#x1F534;
 - **Sprints / Milestones:** although we will not be having timeboxed and all the same length Scrum sprints (they are too rigid for a project like this, where the rate of development will be variable), it is good to have some short-term (or medium-term) objectives. We will be using milestones for this. Issues which are open and assigned to a milestone can be considered part of that sprint backlog.
 - **Sprint / Project Board**: we will not be having sprint boards. We will have a project board (the one assigned to the repository in GitHub), which is closer to Kanban than to Scrum. These are the repository boards described above.
 
