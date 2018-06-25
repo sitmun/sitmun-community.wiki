@@ -3,11 +3,11 @@ As this project (the open source SITMUN software) is born under an existing orga
 
 
 # People and organizations currently fulfilling the roles
-**TO DO: name the people that fulfill these roles, and their contact information**. 
+<span style="color:red">**TO DO: name the people that fulfill these roles, and their contact information**.</span>
 
 ## For the governance of the project
-* Technical steering committee:
-* Technical steering committee chair:
+### Technical steering committee:
+### Technical steering committee chair:
 
 ## For the agile process
 ### Spokespersons
