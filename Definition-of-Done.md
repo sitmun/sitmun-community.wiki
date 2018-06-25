@@ -6,8 +6,8 @@ The definition of done may be more relaxed at the beginning of a project, but th
 # Definition of done (common)
 This is the checklist that should be applied to every application and plugin in SITMUN before considering that the user stories are properly done. We will probably have son additional checks for some specific applications or plugins that have some particular non-functional requirements.
 
-* The code is ... **TO DO: link to, or explain here, the different quality requirements of the code in this project**
+* The code is ... &#x1F534;**TO DO: link to, or explain here, the different quality requirements of the code in this project**&#x1F534;
 * If the user story has a GUI:
-    * It is responsive. **TO DO: clarify how this will be checked**
-    * It works properly in common browsers and devices **TO DO: clarify how this will be checked**
+    * It is responsive. &#x1F534;**TO DO: clarify how this will be checked**&#x1F534;
+    * It works properly in common browsers and devices &#x1F534;**TO DO: clarify how this will be checked**&#x1F534;
 * The text that the users see is multilingual, and at least it is available in English, Spanish, Catalan and Aranese. This list of languages reflects the current requirements, and may be different in the future, or even for different applications and plugins.
