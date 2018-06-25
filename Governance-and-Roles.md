@@ -4,9 +4,6 @@ As this project (the open source SITMUN software) is born under an existing orga
 
 # People and organizations currently fulfilling the roles
 &#x1F534;**TO DO: name the people that fulfill these roles, and their contact information**&#x1F534;
-```diff
-- TO DO: name the people that fulfill these roles, and their contact information
-```
 
 ## For the governance of the project
 ### Technical steering committee:
