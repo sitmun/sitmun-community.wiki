@@ -30,7 +30,7 @@ There are repositories for plugins (`plugin` appears in the name) and applicatio
 1. After a successful build, a SonarQube static analysis will be tried. It will fail unless you have been given permission to use the SonarCloud instance of this project. For this to work, go to [How to Collaborate](https://github.com/sitmun/community/wiki/how-to-collaborate) and follow the instructions related to Sonar Cloud. 
     1. As a quick summary, you need a Sonar Cloud account (you can use your GitHub account) and an owner of the SITMUN organization in Sonar Cloud must add you to that organization. Then you can go to your [Sonar Cloud Account Security Configuration](https://sonarcloud.io/account/security) generate a token, and put that token in a text file in your `gradle.properties` file By default this file is in `$HOME/.gradle/gradle.properties`, but if you have defined the environment variable `GRADLE_USER_HOME` then it is in `$GRADLE_USER_HOME/gradle.properties`. Create the file if it does not exist. You will have to add a line like this one: `systemProp.sonar.login=LONG_CHAR_STRING_THAT_IS_YOUR_SONARCLOUD_TOKEN`.
 
-If you want to develop with an IDE (**TODO: improve and complete this explanation**):
+If you want to develop with an IDE &#x1F534;**TODO: improve and complete this explanation**&#x1F534;:
 
 1. Import each repository as a project in your IDE.
 E.g. Eclipse: Import > General > Import from Folder or Archive
