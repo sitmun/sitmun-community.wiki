@@ -34,7 +34,7 @@ Embracing the change as an opportunity, an important trait of agile processes, r
 
 The essential artifacts and activities related to this are:
 
-* The project boards and the issue trackers allow to inspect the current status of the development. There are also other, more detailed and technical sources of information such as the commits in the repositories, the status in the continuous integration servers, the quality checks in the static code analyzers etc.
+* The project boards, the milestones and the issue trackers allow to inspect the current status of the development. There are also other, more detailed and technical sources of information such as the commits in the repositories, the status in the continuous integration servers, the quality checks in the static code analyzers etc.
 * In Scrum there are two activities, meetings, after each sprint: a review, that allows inspection and adaptation regarding the product, and the retrospective, which allows for the improvement of the process. Given the characteristics of this project, after a milestone has been completed there should be at least one meeting, typically non physical, that takes into consideration both the product and the process (lets call it reviewspective). If those reviewspectives start to become too long, separating both aspects should be considered.
 * Opportunistic inspection and adaptation is important. If a problem can be easily fixed after detecting it, do not wait. If the chats or the comments in the issues point out specific problems with the design of the system, the build process or whatever, note it down for the next reviewspective.
 
