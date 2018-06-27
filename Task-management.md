@@ -17,15 +17,11 @@ Taking this into consideration, here is how the main Scrum/Kanban artifacts will
 
 - **Product Backlog:** issues associated to a project which are open but not assigned neither to a milestone nor to a person are the product backlog items. These items may be estimated and prioritized.
 &#x1F534;**TO-DO: decide if and how to express that in the issues**&#x1F534;
-- **Sprints / Milestones:** although we will not be having timeboxed and all the same length Scrum sprints (they are too rigid for a project like this, where the rate of development will be variable), it is good to have some short-term (or medium-term) objectives. We will be using milestones for this. Issues which are open and assigned to a milestone can be considered part of that sprint backlog.
-- **Sprint / Project Board**: we will not be having sprint boards. We will have a project board (the one assigned to the repository in GitHub), which is closer to Kanban than to Scrum. These are the repository boards described above.
-
-
-# General processes
-
 * **Create product backlog items**: to add items to the product backlog for new functionalities (e.g. user stories), bug fixes, and other tasks, if you know to which application or plugin they belong, go to the issues of the repository of the application or plugin, and create a new issue. Associate it with the project (it should be named as the repository), but do not assign it to any developer nor to a milestone.
     * If you do not know the right application or plugin, go to the [community repository](https://github.com/sitmun/community), create the issue there and assign it the community project so it appears in the Backlog column of [that project board](https://github.com/orgs/sitmun/projects/1).
     * A responsible should check the Backlog column of the community project board, and move those issues that belong to an application or plugin to those repositories.
+- **Sprints / Milestones:** although we will not be having timeboxed and all the same length Scrum sprints (they are too rigid for a project like this, where the rate of development will be variable), it is good to have some short-term (or medium-term) objectives. We will be using milestones for this. Issues which are open and assigned to a milestone can be considered part of that sprint backlog.
+- **Sprint / Project Board**: we will not be having sprint boards. We will have a project board (the one assigned to the repository in GitHub), which is closer to Kanban than to Scrum. These are the repository boards described above.
 * **Sprint / milestone planning**: create a milestone in the application or plugin repository. Give it a due date, unless there is a better way to determine if that milestone is finished. Select items from the product backlog and assign them to the milestone.
 * **Sprint execution**: assign open issues with a milestone to some developer and move it to the "In progress" column. When an issue is finished, close it (it will move automatically to the Done column of the board).
 
@@ -35,6 +31,3 @@ An issue, generally a feature or a bug fix, is finished if, both:
 * It passes the quality checks described in the [definition of done](https://github.com/sitmun/community/wiki/Definition-of-Done).
  
 Remember that, generally speaking, the project boards of the repositories provide a view on the issues created for that repository plus, maybe, some additional cards. They are not a totally different artifact, they are just a different way to show the status of the issues.
-
-
-
