@@ -64,9 +64,9 @@ As far as we know, this only happens in Windows. The build uses Gradle, which cr
 
 ## The build process says at some point that node or npm is is not recognized
 The build process (specifically client-side part) uses nodejs and npm. So you need to fulfil these prerequisites. Usually npm is installed with Node.js (https://nodejs.org/en/). Intall both, and then check if you have Node.js installed, runing this command in your terminal:
-> node -v
+``` node -v ```
 To confirm that you have npm installed you can run this command in your terminal:
-> npm -v
+``` npm -v ```
 
 ## The build fails because ERROR in Missing binding 
 The specific problem is that Node Sass could not find a binding for your current environment. It's unusual but sometimes node-sass is unuable to obtain the proper binding and the build process shows the following error:
