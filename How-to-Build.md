@@ -73,7 +73,7 @@ npm -v
 ```
 
 ## The build fails because ERROR in Missing binding 
-The specific problem is that Node Sass could not find a binding for your current environment. It's unusual but sometimes node-sass is unuable to obtain the proper binding and the build process shows the following error:
+The specific problem is that Node Sass could not find a binding for your current environment. It's unusual but sometimes node-sass is unable to obtain the proper binding and the build process shows the following error:
 ```
 ERROR in Missing binding ..xxx.../node_modules/node-sass/vendor/..xxx../binding.node 
 ```
