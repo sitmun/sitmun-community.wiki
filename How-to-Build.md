@@ -2,7 +2,7 @@
 ## Software
 * Java 1.8 (required both by the code of the application and by current versions of Gradle).
 * Git.
-* nodejs.
+* nodejs 8+.
 * npm.
 
 ## Environment configuration
