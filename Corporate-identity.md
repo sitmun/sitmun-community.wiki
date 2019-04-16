@@ -1,0 +1,1 @@
+Documents related to the corporate image of the SITMUN project
