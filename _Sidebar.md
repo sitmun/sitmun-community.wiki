@@ -17,4 +17,4 @@
 * [Architecture and Design Diagrams](https://github.com/sitmun/community/wiki/Architecture-and-Design-Diagrams)
 
 **Identity**
-* [Corporate image](https://github.com/sitmun/community/wiki/s)
+* [Corporate image](https://github.com/sitmun/community/wiki/Corporate-identity)
