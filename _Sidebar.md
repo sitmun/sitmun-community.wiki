@@ -13,7 +13,7 @@
 * [How to Deploy](https://github.com/sitmun/community/wiki/how-to-deploy)
 * [Versioning](https://github.com/sitmun/community/wiki/Versioning)
 * [Git Workflows](https://github.com/sitmun/community/wiki/git-workflows)
-* [Architecture and Design Diagrams](https://github.com/sitmun/community/wiki/Architecture-and-Design-Diagrams)
+* [Architecture Design and API Docs](https://github.com/sitmun/community/wiki/Architecture-and-Design-Diagrams)
 
 **Identity**
 * [Corporate image](https://github.com/sitmun/community/wiki/Corporate-identity)
