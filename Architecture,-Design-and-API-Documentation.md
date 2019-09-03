@@ -1,3 +1,6 @@
+# API Documentation
+- The client (Angular) elements of the core plugin, [i.e. the JavaScript API](https://sitmun.github.io/doc-angular/index.html), which will be used my most, if not all, applications is documented using [Compodoc](https://compodoc.app/).
+
 # Packages and libraries
 The following diagram shows the main packages and libraries of the system:
 [Packages in plantUML](https://www.plantuml.com/plantuml/svg/ZP9DYy8m48Rl-HN1knuMzIHY2xjugBZWmVFOXZAOJi8qFSZYVzz9hCLI5pQ7C1_FEnbcici3SEWQgrHxHVB0qEZIDTwHeN0ADskqP3-K2XZ4FW2Izb1UeJQj1ggqnGi3escLwkDwrc9eEff3rQ3Stiyq21mzlTc8Rx64W8wsM_sZxbDXCCmO72FOGVuIUrzaKiNRhfRtAzEuL24Q8ds4a-hTsxsgT6oIAXfZbPOpgBxOKPX_oY2Avo1cFJFYpkOIxLJo_3tD7xsX0cw6ssLYZiLo2Xr0fX07a57TMU147h8fsEVN2SXedOZxkFDSZ7yqVlACLEVEXLHCtFmlQFKaLbDYZnV39FqdPezzHtSjYtlyZCLYcuQjNZSTWt5lAYrlGDJEK2N_yXS0)
