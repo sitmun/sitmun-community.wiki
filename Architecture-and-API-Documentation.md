@@ -19,6 +19,7 @@ There is [documentation of the REST API resources](https://sitmun.github.io/doc-
 
 ### Database Entities
 
+## Main functionality currently provided by the core plugin
 
 # Packages and libraries
 The following diagram shows the main packages and libraries of the system:
