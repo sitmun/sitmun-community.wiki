@@ -7,12 +7,12 @@ Those elements common to all applications are included under the [core plugin](h
 
 ## Core plugin API Docs
 The documentation is generated automatically from the proper comments and markup in the code every time that a git push to master is done to the repository. The tools currently used are:
-- [Compodoc](https://compodoc.app/) for the JavaScript/Angular components.
+- [Compodoc](https://compodoc.app/) for the Typescript/Angular code.
 - [Swagger2markup](https://github.com/Swagger2Markup/swagger2markup) for the REST API.
 - [Javadoc](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html) for the Java classes in the server.
 
 ### Client (Angular)
-The docs for the client (JavaScript/Angular) elements of the core plugin [are available](https://sitmun.github.io/doc-angular/index.html).
+The docs for the client (TypeScript/Angular) elements of the core plugin [are available](https://sitmun.github.io/doc-angular/index.html).
 
 ### Application server / REST API
 There is [documentation of the REST API resources](https://sitmun.github.io/doc-rest/), and also the Javadocs are [available](https://sitmun.github.io/doc-java/). In both cases the current documentation is lacking proper descriptions, but it provides a starting point and a quick overview of what is available. Besides this, both cases are a straightforward implementation of the data model.
