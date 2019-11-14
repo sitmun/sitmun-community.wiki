@@ -9,11 +9,12 @@
 * [How to Collaborate](https://github.com/sitmun/community/wiki/how-to-collaborate)
 
 **Documentation**
+* [Architecture and API Docs](https://github.com/sitmun/community/wiki/Architecture,-Design-and-API-Documentation)
 * [How to Build](https://github.com/sitmun/community/wiki/how-to-build)
 * [How to Deploy](https://github.com/sitmun/community/wiki/how-to-deploy)
 * [Versioning](https://github.com/sitmun/community/wiki/Versioning)
 * [Git Workflows](https://github.com/sitmun/community/wiki/git-workflows)
-* [Architecture Design and API Docs](https://github.com/sitmun/community/wiki/Architecture,-Design-and-API-Documentation)
+
 
 **Identity**
 * [Corporate image](https://github.com/sitmun/community/wiki/Corporate-identity)
