@@ -1,4 +1,4 @@
-# Architecture
+# Overview of the architecture
 SITMUN design follows a web 3-tier architecture, developed with Angular as the framework on the client side (first tier, client), Spring Boot on the server side offering a REST API (second tier, web/application server) and a relational database as the third tier.
 
 An architectural goal of SITMUN is to develop a plugin-based architecture, where different end-user applications include one or more plugins, and new functionalities can be developed as independently as possible from the rest of the system. The plugins are not intended to be client-side only, and each of them may include some client-side elements, and/or some server-side elements, and/or some database elements even. This is currently still evolving, but it already has guided some basic decisions. A general basic description of how to create a SITMUN application, including the client and server sides, is currently available at <https://sitmun.github.io/doc-angular/additional-documentation/usage.html>.
