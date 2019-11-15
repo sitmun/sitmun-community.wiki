@@ -1,7 +1,7 @@
 # Prerrequisites
 
 * A travis account (https://travis-ci.org/)
-* A sonarclud account (https://sonarcloud.io/)
+* A sonarcloud account (https://sonarcloud.io/)
 * Join to the sitmun organization in travis
 * Join to the sitmun organization in sonarcloud
 * Generate an authentication token in sonarcloud. See: https://about.sonarcloud.io/get-started/
