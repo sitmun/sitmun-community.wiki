@@ -6,8 +6,14 @@ The following figure represents the service infraestructure:
 # Repositories and packages
 The three libraries that can be imported by different applications are published in the [GitHub packages registry](https://github.com/features/packages): [**org.sitmun.plugin.core** package](https://github.com/sitmun/sitmun-backend-core/packages/103504), developed in [this repository](https://github.com/sitmun/sitmun-backend-core), [**@sitmun/frontend-core** package](https://github.com/sitmun/sitmun-frontend-core/packages/105106), developed in [this repository](https://github.com/sitmun/sitmun-frontend-core) and [**@sitmun/frontend-gui** package](https://github.com/sitmun/sitmun-frontend-gui/packages/105517), developed in [this repository](https://github.com/sitmun/sitmun-frontend-gui).
 
-Each application has its own repository in the [SITMUN organization](https://github.com/sitmun/).
+Each application has its own repository in the [SITMUN organization](https://github.com/sitmun/) but, of course, they are not published as packages in the registry.
 
+# Build scripts
+Currently every plugin/library/application includes in its repository a `/build-scripts` folder with the BASH shell scripts used to build and deploy them. These shell scripts use Gradle tasks, and some shell basic commands. In turn, those Gradle tasks use npm commands when necessary.
+
+The scripts are used by the Travis CI build process. You can also use them from a BASH shell to build the project on your computer. Or you can look at the Gradle tasks used in those BASH scripts, they are pretty simple, and configure your IDE or environment to use the same tasks. You can also call those Gradle tasks from the command line.
+
+ENVIRONMENT VARIABLES
 
 # Travis CI
 # Gradle and NPM
