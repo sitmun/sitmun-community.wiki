@@ -10,6 +10,7 @@
 
 **Documentation**
 * [Architecture and API Documentation](https://github.com/sitmun/community/wiki/Architecture-and-API-Documentation)
+* [Build Process](https://github.com/sitmun/community/wiki/Build-process)
 * [How to Build](https://github.com/sitmun/community/wiki/how-to-build)
 * [How to Deploy](https://github.com/sitmun/community/wiki/how-to-deploy)
 * [Versioning](https://github.com/sitmun/community/wiki/Versioning)
