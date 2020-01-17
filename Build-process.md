@@ -9,13 +9,21 @@ The three libraries that can be imported by different applications are published
 Each application has its own repository in the [SITMUN organization](https://github.com/sitmun/) but, of course, they are not published as packages in the registry.
 
 # Build scripts
-Currently every plugin/library/application includes in its repository a `/build-scripts` folder with the BASH shell scripts used to build and deploy them. These shell scripts use Gradle tasks, and some shell basic commands. In turn, those Gradle tasks use npm commands when necessary.
+Currently every plugin/library/application includes in its repository a `/build-scripts` folder with the Bash shell scripts used to build and deploy them. These shell scripts use Gradle tasks, defined in the build.gradle and gradle.properties files in the repositories, and some shell basic commands. In turn, those Gradle tasks use npm and ng (Angular) commands when necessary.
 
-The scripts are used by the Travis CI build process. You can also use them from a BASH shell to build the project on your computer. Or you can look at the Gradle tasks used in those BASH scripts, they are pretty simple, and configure your IDE or environment to use the same tasks. You can also call those Gradle tasks from the command line.
+The scripts are used by the Travis CI build process. You can also use them from a BASH shell to build the project on your computer. Or you can look at the Gradle tasks used in those BASH scripts, they are quite simple, and configure your IDE or environment to use the same tasks. You can also call those Gradle tasks from the command line. You can also use the npm or ng commands directly instead of through the corresponding Gradle tasks.
 
-ENVIRONMENT VARIABLES
+The scripts require a number of values that are different for each developer / build environment, and other values which are secrets that can't be shared in the repositories. Those values must be in environment variables. Depending on the repository and your needs your environment will need to have defined:
+
+- USERNAME: Your GitHub user. Required to access to the packages in the GitHub registry, and to publish packages there.
+- GITHUB_API_KEY: A GitHub personal access token, created for USERNAME and [with, at least, the required scopes](https://help.github.com/en/github/managing-packages-with-github-packages/about-github-packages). These scopes are, in a nutshell, `read:packages` to download and install packages from GitHub packages and `write:packages` to upload and publish. Your GitHub user needs also read permissions on the repository to download packages, and write permission to publish them.
+- SONAR_TOKEN: 
+
 
 # Travis CI
+[The SITMUN organization in Travis](https://travis-ci.com/sitmun) includes the repositories of the different libraries and applications. Currently all of them are configured to be built, and deployed in case of the packages, in Travis CI. The environment variables which are necessary by the build scripts are established in the Settings of each repository in Travis CI.
+
+
 # Gradle and NPM
 # Github packages
 # Tools used for code documentation
