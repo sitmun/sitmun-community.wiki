@@ -1,1 +1,19 @@
-Build
+# Overview
+The following figure represents the service infraestructure:
+[Service Infraestructure in plantUML](https://www.plantuml.com/plantuml/svg/HP11RiGW34NtFeKlm0MYA1ffghQpw6fcXxeWmSsW8I4o9bLLzUubaAPi_F_7jfvyYc9OqkG1n8adl1AlRg28b_c33KNXD4XYWlpqYvDtD1579yMyflxFtrCF-iPcTV5yAQ4Ka_lOM4-rhqZGRsQbkIJJfa1Vmspux4Eo9OsR1VqKXWTnIMoHi9ZXOSPAIOnj-yncegx3R_W1o1YeqgAw7QZPAYx9UwW1jehTU1UrmpNO9-SjL8VAXizvcwwOjHnfHTrRZqK5jK79buAY_xzsvbgEDHMzGKkB3ry09vfjllyl)
+![](https://www.plantuml.com/plantuml/svg/HP11RiGW34NtFeKlm0MYA1ffghQpw6fcXxeWmSsW8I4o9bLLzUubaAPi_F_7jfvyYc9OqkG1n8adl1AlRg28b_c33KNXD4XYWlpqYvDtD1579yMyflxFtrCF-iPcTV5yAQ4Ka_lOM4-rhqZGRsQbkIJJfa1Vmspux4Eo9OsR1VqKXWTnIMoHi9ZXOSPAIOnj-yncegx3R_W1o1YeqgAw7QZPAYx9UwW1jehTU1UrmpNO9-SjL8VAXizvcwwOjHnfHTrRZqK5jK79buAY_xzsvbgEDHMzGKkB3ry09vfjllyl)
+
+# Repositories and packages
+The three libraries that can be imported by different applications are published in the [GitHub packages registry](https://github.com/features/packages): [**org.sitmun.plugin.core** package](https://github.com/sitmun/sitmun-backend-core/packages/103504), developed in [this repository](https://github.com/sitmun/sitmun-backend-core), [**@sitmun/frontend-core** package](https://github.com/sitmun/sitmun-frontend-core/packages/105106), developed in [this repository](https://github.com/sitmun/sitmun-frontend-core) and [**@sitmun/frontend-gui** package](https://github.com/sitmun/sitmun-frontend-gui/packages/105517), developed in [this repository](https://github.com/sitmun/sitmun-frontend-gui).
+
+Each application has its own repository in the [SITMUN organization](https://github.com/sitmun/).
+
+
+# Travis CI
+# Gradle and NPM
+# Github packages
+# Tools used for code documentation
+The documentation is generated automatically from the proper comments and markup in the code every time that a git push to master is done to the repository. The tools currently used are:
+- [Compodoc](https://compodoc.app/) for the Typescript/Angular code.
+- [Swagger2markup](https://github.com/Swagger2Markup/swagger2markup) for the REST API.
+- [Javadoc](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html) for the Java classes in the server.
