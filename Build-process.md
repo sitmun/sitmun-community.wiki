@@ -35,12 +35,14 @@ There is also a `build-local.sh` script that runs `script.sh` and, if successful
 # SonarCloud
 Each repository has a `sonar-project.properties` file with the proper configuration to make it possible to analyze its code on SonarCloud.
 
-# Programming languages and runtimes
+# Programming languages, runtimes and tools
 Some repositories use only Java (e.g. the backend-core), others use only Node.js and others use both. In any case you may need:
 
 * Java 1.8 (required both by the code of the application and by the version currently in use of the Gradle Wrapper).
 * Node.js 8+.
 * Npm (should be installed when you install Node.js).
+
+You also need the Git client.
 
 # Gradle
 Each repository in the project includes a version of the [Gradle Wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html), and it is recommended to use that version because it is the one that has been tested. The `build.gradle` file in the repository will declare the Gradle plugins which are necessary, that will be installed when needed. So you do not need to have Gradle installed in your computer.
