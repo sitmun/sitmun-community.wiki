@@ -35,8 +35,9 @@ There is also a `build-local.sh` script that runs `script.sh` and, if successful
 # SonarCloud
 Each repository has a `sonar-project.properties` file with the proper configuration to make it possible to analyze its code on SonarCloud.
 
-# Gradle and NPM
-# Github packages
+# Gradle and Npm
+Each repository in the project includes a version of the [Gradle Wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html), and it is recommended to use that version because it is the one that has been tested. The `build.gradle` file in the repository will declare the Gradle plugins which are necessary for everything, so except for a Java Virtual Machine (Java 8 at this moment), everything you need to build the projects should be in their repositories.
+
 # Tools used for code documentation
 The documentation is generated automatically from the proper comments and markup in the code every time that a git push to master is done to the repository. The tools currently used are:
 - [Compodoc](https://compodoc.app/) for the Typescript/Angular code.
