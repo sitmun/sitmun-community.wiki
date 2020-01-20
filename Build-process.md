@@ -6,6 +6,10 @@ The following figure represents the service infraestructure:
 # Repositories and packages
 The three libraries that can be imported by different applications are published in the [GitHub packages registry](https://github.com/features/packages): [**org.sitmun.plugin.core** package](https://github.com/sitmun/sitmun-backend-core/packages/103504), developed in [this repository](https://github.com/sitmun/sitmun-backend-core), [**@sitmun/frontend-core** package](https://github.com/sitmun/sitmun-frontend-core/packages/105106), developed in [this repository](https://github.com/sitmun/sitmun-frontend-core) and [**@sitmun/frontend-gui** package](https://github.com/sitmun/sitmun-frontend-gui/packages/105517), developed in [this repository](https://github.com/sitmun/sitmun-frontend-gui). Github packages only supports scoped packages in their npm registry. SITMUN npm packages must be scoped as `@sitmun`.
 
+Every SITMUN repository which library/application publishes, or imports, npm packages from/on the Github registry includes a `.npmrc` file with its URL, `registry=https://npm.pkg.github.com/sitmun`, to make it more difficult to accidentally publish on a different package registry. The `package.json` of those libraries that intend to published to this registry must include a line such as `"repository": "git://github.com/sitmun/REPOSITORY_NAME.git"`. The packages must be public in order to be publishable (e.g., you can add `"private" : "false"` to packages.json).
+
+
+
 Applications have their own repositories in the [SITMUN organization](https://github.com/sitmun/) but, of course, they are not published as packages in the registry.
 
 # Build scripts
