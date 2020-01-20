@@ -19,13 +19,13 @@ The scripts require a number of values that are different for each developer / b
 
 - USERNAME: Your GitHub user. Required to access to the packages in the GitHub registry, and to publish packages there, with the proper access token (see next point).
 - GITHUB_API_KEY: A GitHub personal access token, created for USERNAME and [with, at least, the required scopes](https://help.github.com/en/github/managing-packages-with-github-packages/about-github-packages). These scopes are, in a nutshell, `read:packages` to download and install packages from GitHub packages and `write:packages` to upload and publish. Your GitHub user needs also read permissions on the repository to download packages, and write permission to publish them.
-- SONAR_TOKEN: 
+- SONAR_TOKEN: A SonarCloud authentication token is required for the sonarqube Gradle task to work on your computer. You can have it added to your local gradle.properties (`$HOME/.gradle/gradle.properties) as `systemProp.sonar.login=YOUR_TOKEN` instead of usring this environment variable.
 
 Generally speaking, the build-scripts are:
 - `script.sh`: main build process. Install dependencies, compile, pass tests. It runs in the `script:` stage of Travis CI.
 - `after_success.sh`: It runs the static code analyzer. This goes in the `after_sucess` stage of Travis CI.
-- `deploy_docs.sh`: It builds the code documentation from the proper code comments and publishes it to <https://sitmun.github.io/). This also goes in the `after_sucess` stage of Travis CI.
-- `deploy.sh`: It publishes the package to the proper Github packages registry. Only used in the libraries that are actually published as packages. It runs in the `deploy` stage of Travis CI, but only for tagged commits. So you can push changes to a library as you like, but if you want that to be published as a package you must tag the commit before (see <https://github.com/sitmun/community/wiki/Versioning> for more details).
+- `deploy_docs.sh`: It builds the code documentation from the proper code comments and publishes it to <https://sitmun.github.io/>. This also goes in the `after_sucess` stage of Travis CI.
+- `deploy.sh`: It publishes the package to the proper Github packages registry. Only used in the libraries that are actually published as packages. It runs in the `deploy` stage of Travis CI, but only for tagged commits. So you can push changes to a library as you like, but if you want that to be published as a package by Travis CI you must tag the commit before (see [Versioning](https://github.com/sitmun/community/wiki/Versioning) for more details). Of course, you can run locally the `deploy.sh` script and then it will deploy to the repository whatever you have built locally, but again, before doing this read the [Versioning](https://github.com/sitmun/community/wiki/Versioning) page.
 
 There is also a `build-local.sh` script that runs `script.sh` and, if successful, `after_sucess.sh`. You can use it in your computer if you want to do that and save a few keystrokes.
 
