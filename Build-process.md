@@ -17,6 +17,7 @@ The scripts are used by the Travis CI build process (you can look for the `.trav
 
 The scripts require a number of values that are different for each developer / build environment, and other values which are secrets that can't be shared in the repositories. Those values must be in environment variables. Depending on the repository and your needs your environment will need to have defined:
 
+- JAVA_HOME. Make sure it points to a proper installation of the required version of Java.
 - USERNAME: Your GitHub user. Required to access to the packages in the GitHub registry, and to publish packages there, with the proper access token (see next point).
 - GITHUB_API_KEY: A GitHub personal access token, created for USERNAME and [with, at least, the required scopes](https://help.github.com/en/github/managing-packages-with-github-packages/about-github-packages). These scopes are, in a nutshell, `read:packages` to download and install packages from GitHub packages and `write:packages` to upload and publish. Your GitHub user needs also read permissions on the repository to download packages, and write permission to publish them.
 - SONAR_TOKEN: A SonarCloud authentication token is required for the sonarqube Gradle task to work on your computer. You can have it added to your local gradle.properties (`$HOME/.gradle/gradle.properties`) as `systemProp.sonar.login=YOUR_TOKEN` instead of using this environment variable.
