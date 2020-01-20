@@ -50,3 +50,41 @@ The documentation is generated automatically from the proper comments and markup
 - [Compodoc](https://compodoc.app/) for the Typescript/Angular code.
 - [Swagger2markup](https://github.com/Swagger2Markup/swagger2markup) for the REST API.
 - [Javadoc](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html) for the Java classes in the server.
+
+# Some potential problems and solutions
+## Running build-script.sh fails, saying that it cannot find .gradlew
+The error message may include something like `./gradlew: No such file or directory`.
+The solution is running `build-script.sh` from the root of the repository, the same directory that contains the `.travis.yml` file, as `./build-scripts/build-local.sh`.
+
+## Fails the execution of the sonarqube task
+The error message may include something like `Execution failed for task: ':sonarqube'`.
+The build has finished successfully, but it has not been able to make the static code analysis in SonarCloud. Following the instructions above regarding how to configure an user and a security token for SonarCloud should fix this.
+
+## The build fails because a :test failed because of Tomcat
+There will be an exception like this one: 
+```
+org.sitmun.plugin.core.annotation.SitmunApplicationTests > createsSpringApplication FAILED
+      org.springframework.boot.context.embedded.tomcat.ConnectorStartFailedException at SitmunApplicationTests.java:10` 
+```
+The embedded Tomcat fails to start, most probably because there is a server in the machine using the same port. This port is by default the 8080. To prevent this problem, you can set up the `SERVER_PORT` environment variable to another port, as explained above.
+
+## The build process says at some point that a temporary directory cannot be deleted
+As far as we know, this only happens in Windows. The build uses Gradle, which creates typically two Java processes: one to run the tasks, and the Gradle daemon to make it faster to launch it later. If any of these processes is alive, the temporary directories can't be deleted. The build should work as expected, but you will have some unnecessary directories kept in your temp directory. You can delete them later (at any moment) with the file explorer. If this fails, it will normally because the Gradle daemon has them locked. In that case, you can stop it with `gradlew.bat --stop` for instance, and then you can delete them normally.
+
+## The build process says at some point that node or npm is is not recognized
+The build process (specifically client-side part) uses nodejs and npm. So you need to fulfil these prerequisites. Usually npm is installed with Node.js (https://nodejs.org/en/). Intall both, and then check if you have Node.js installed, runing this command in your terminal:
+``` 
+node -v
+```
+To confirm that you have npm installed you can run this command in your terminal:
+```
+npm -v
+```
+
+## The build fails because ERROR in Missing binding 
+The specific problem is that Node Sass could not find a binding for your current environment. It's unusual but sometimes node-sass is unable to obtain the proper binding and the build process shows the following error:
+```
+ERROR in Missing binding ..xxx.../node_modules/node-sass/vendor/..xxx../binding.node 
+```
+One solution is to obtain manually the binding from the releases repo here: https://github.com/sass/node-sass/releases
+Then, rename the binding as binding.node and place it in the proper path (creating the folder needed)
