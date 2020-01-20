@@ -54,6 +54,14 @@ The documentation is generated automatically from the proper comments and markup
 - [Swagger2markup](https://github.com/Swagger2Markup/swagger2markup) for the REST API.
 - [Javadoc](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html) for the Java classes in the server.
 
+# Configuration of an IDE &#x1F534;**TODO: improve and complete this explanation**&#x1F534;:
+
+1. Import each repository as a project in your IDE.
+E.g. Eclipse: Import > General > Import from Folder or Archive
+1. Obtain the dependencies with Gradle or npm (if Java is not used in that project and you know what you are doing).
+E.g. Eclipse: 'Add gradle nature' in the contextual menu of your project. Automatically dependencies will be resolved
+1. You can configure your IDE to use `Gradle assemble` or the Gradle task that appears in the `/build-scripts/script.sh` file in your repository to rebuild the project.
+
 # Some potential problems and solutions
 ## Running build-script.sh fails, saying that it cannot find .gradlew
 The error message may include something like `./gradlew: No such file or directory`.
@@ -69,7 +77,9 @@ There will be an exception like this one:
 org.sitmun.plugin.core.annotation.SitmunApplicationTests > createsSpringApplication FAILED
       org.springframework.boot.context.embedded.tomcat.ConnectorStartFailedException at SitmunApplicationTests.java:10` 
 ```
-The embedded Tomcat fails to start, most probably because there is a server in the machine using the same port. This port is by default the 8080. To prevent this problem, you can set up the `SERVER_PORT` environment variable to another port, as explained above.
+The embedded Tomcat fails to start, most probably because there is a server in the machine using the same port. This port is by default the 8080. To prevent this problem, you can set up the `SERVER_PORT` environment variable to another port. 
+
+Spring boot applications can externalize its configuration for the same code to be run in different environments. There are [many ways](https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html) to do this. When different ones are used, there is a defined order of preference among them.
 
 ## The build process says at some point that a temporary directory cannot be deleted
 As far as we know, this only happens in Windows. The build uses Gradle, which creates typically two Java processes: one to run the tasks, and the Gradle daemon to make it faster to launch it later. If any of these processes is alive, the temporary directories can't be deleted. The build should work as expected, but you will have some unnecessary directories kept in your temp directory. You can delete them later (at any moment) with the file explorer. If this fails, it will normally because the Gradle daemon has them locked. In that case, you can stop it with `gradlew.bat --stop` for instance, and then you can delete them normally.
