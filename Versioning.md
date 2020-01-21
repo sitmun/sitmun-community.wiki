@@ -37,21 +37,16 @@ For the SITMUN applications we will follow a scheme with numbers `MAJOR.MINOR.PA
 * MINOR is increased when the deployment of that version should be automatic and in the same environment that the previous version, and when the final users will not perceive important changes.
 * PATCH is increased if only some bugs have been fixed and there is no need to increase the MINOR or the MAJOR.
 
-# How to create and update version identifiers in the Git repositories
-In every repository we will use two different strategies to identify which commits correspond to which versions.
+# Manage versions in GitHub repositories and packages
+For now, the Git workflow in SITMUN is centralized, so every commit that needs to be shared with others goes to the master branch in the GitHub repositories, although developers may create as many branches as they want in their local Git repositories.
 
-- For SNAPSHOT versions, we will use branches. As SNAPSHOT versions are supposed to change during its development, it is natural to use a mechanism that allows to move them from commit to commit. Tags can be moved, but this should be just to fix mistakes. Branches, on the other hand, are perfect for this.
-- For release versions (those which are not SNAPSHOTS), we will use annotated tags. These are not supposed to change (i.e. version 0.1.0 should point to the same commit forever) so tags are the right choice. As lightweight tags are supposed to be just temporary or private, we will be using annotated tags.
+Release versions (i.e. versions for packages that are going to published in Github packages) will use annotated tags in GitHub (lightweight tags are supposed to be just temporary or private, so we will be using annotated tags).
 
-## Identifying SNAPSHOTS and release versions
-The [workflow of this project](https://github.com/sitmun/community/wiki/git-workflows) is centralized. This means that development is normally done in the master branch of every repository. We will be creating branches to mark the snapshot versions, but **development will still take place in the master branch**. 
-Taken this into consideration, this is a common example that illustrates the process to be followed:
+The latest version published corresponds to the latest annotated commit. The changes in later commits are considered to be part of the version in development. These changes are developed locally and pushed, when it makes sense, to GitHub, to the master branch.
 
-- The current version of the repository is, say, `0.1.0-SNAPSHOT`. Someone created a branch named `0.1.0-SNAPSHOT`, pushed it to the GitHub repository, and the latest commit of the master branch is also the latest commit of the `0.1.0-SNAPSHOT` branch.
-- A developer works in its local clone of the repository, in the master branch. She creates commits as she needs. Once she decides to push her changes, she will typically update the snapshot branch. To do so, she moves to that branch `git checkout 0.1.0-SNAPSHOT`, merges master with it `git merge master`, returns to master `git checkout master` and finally pushes her changes, both in the master branch `git push origin master` and in the snapshot `git push origin 0.1.0-SNAPSHOT`.
-    - Notice that the merge will always be a fast-forward, unless someone broke something.
-- When the other developers pull these changes they should be in their master branch. The pull will fetch changes in the origin/master branch and will merge it with the local master. It will also fetch the `origin/0.1.0-SNAPSHOT` branch but it will not attempt to merge with the local one. The developers will have to change to their local `0.1.0-SNAPSHOT` branch with `git checkout 0.1.0-SNAPSHOT` (or create one if they don't have it yet with `git branch 0.1.0-SNAPSHOT`) and then merge with the origin one with `git merge origin/0.1.0-SNAPSHOT`. Typically they will return immediately to master with `git checkout master` to keep working.
-- Once a commit is 'good enough' to be released, it should be tagged with a version identifier. If we have been working in the 0.1.0-SNAPSHOT, we will:
+To publish a given commit as a public versioned package, it must be tagged with a version identifier. To do this:
+
+
     - Edit its `build.gradle` file to change the `version` attribute to `0.1.0', and build to make sure it passes all tests.
     - Create an annotated tag with `git tag -a 0.1.0 -m "Interesting tag message"`. Once created the tag, we push it with `git push origin 0.1.0` so the current commit is tagged as `0.1.0`.
     - Notice that this commit should still have a branch `0.1.0-SNAPSHOT` pointing to it. That is fine: the last snapshot commit for a given version should be the release commit for that version.
