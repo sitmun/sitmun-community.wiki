@@ -4,7 +4,7 @@ Git is a flexible tool that can be used following many different workflows. A nu
 
 All of these workflows have advantages and disadvantages. These depend on the kind of project, the developers and the objectives. Besides these circumstances, Git is a tool in the intersection among software development, software operations and project management. This makes it necessary to examine the workflows taking into consideration also these three points of view. 
 
-SITMUN, at least in its present state, has a number of characteristics which are important to select a Git workflow. It is a geographic information system developed with current, but mature, technologies, an important integration of standard components and services, relational database, two programming languages and a three-tier client-server architectural style with a certain extra complexity due to the necessity to include plugins.
+SITMUN, at least in its present state, has a number of characteristics which are important to select a Git workflow. It is a geographic information system developed with current, but mature, technologies, an important integration of standard components and services, relational database, two programming languages and a three-tier client-server architectural style with a certain extra complexity due to the interest to have independent, compatible plugins.
 
 Although the initial development team is small and well integrated, new developers from different organizations will be incorporated soon. And on the medium and the long term it is expected to have a number of smaller contributions due to its nature as an open source software project.
 
