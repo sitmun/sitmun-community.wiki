@@ -17,7 +17,8 @@ The scripts are used by the Travis CI build process (you can look for the `.trav
 
 The scripts require a number of values that are different for each developer / build environment, and other values which are secrets that can't be shared in the repositories. Those values must be in environment variables. Depending on the repository and your needs your environment will need to have defined:
 
-- JAVA_HOME. Make sure it points to a proper installation of the required version of Java.
+- TRAVIS_BUILD_DIR: Make sure that this points to the root directory of the repository, where the file `.travis.yml` exists. In Travis this is automatically setup for ever build.
+- JAVA_HOME: Make sure it points to a proper installation of the required version of Java.
 - USERNAME: Your GitHub user. Required to access to the packages in the GitHub registry, and to publish packages there, with the proper access token (see next point).
 - GITHUB_API_KEY: A GitHub personal access token, created for USERNAME and [with, at least, the required scopes](https://help.github.com/en/github/managing-packages-with-github-packages/about-github-packages). These scopes are, in a nutshell, `read:packages` to download and install packages from GitHub packages and `write:packages` to upload and publish. Your GitHub user needs also read permissions on the repository to download packages, and write permission to publish them.
 - SONAR_TOKEN: A SonarCloud authentication token is required for the sonarqube Gradle task to work on your computer. You can have it added to your local gradle.properties (`$HOME/.gradle/gradle.properties`) as `systemProp.sonar.login=YOUR_TOKEN` instead of using this environment variable.
@@ -28,7 +29,7 @@ Generally speaking, the build-scripts are:
 - `deploy_docs.sh`: It builds the code documentation from the proper code comments and publishes it to <https://sitmun.github.io/>. This also goes in the `after_sucess` stage of Travis CI.
 - `deploy.sh`: It publishes the package to the proper Github packages registry. Only used in the libraries that are actually published as packages. It runs in the `deploy` stage of Travis CI, but only for tagged commits. So you can push changes to a library as you like, but if you want that to be published as a package by Travis CI you must tag the commit before (see [Versioning](https://github.com/sitmun/community/wiki/Versioning) for more details). Of course, you can run locally the `deploy.sh` script and then it will deploy to the repository whatever you have built locally, but again, before doing this read the [Versioning](https://github.com/sitmun/community/wiki/Versioning) page.
 
-There is also a `build-local.sh` script that runs `script.sh` and, if successful, `after_sucess.sh`. You can use it in your computer if you want to do that and save a few keystrokes.
+There is a `build-local.sh` script that runs `script.sh` and, if successful, `after_sucess.sh`. You can use it in your computer if you want to do that and save a few keystrokes. Besides this, it automatically makes TRAVIS_BUILD_DIR=${PWD}, so you can run it from the root directory of the repository.
 
 # Travis CI
 [The SITMUN organization in Travis](https://travis-ci.com/sitmun) includes the repositories of the different libraries and applications. Currently all of them are configured to be built, and deployed in case of the packages, in Travis CI. The environment variables which are necessary by the build scripts are established in the Settings of each repository in Travis CI.
@@ -65,7 +66,7 @@ E.g. Eclipse: 'Add gradle nature' in the contextual menu of your project. Automa
 # Some potential problems and solutions
 ## Running build-script.sh fails, saying that it cannot find .gradlew
 The error message may include something like `./gradlew: No such file or directory`.
-The solution is running `build-script.sh` from the root of the repository, the same directory that contains the `.travis.yml` file, as `./build-scripts/build-local.sh`.
+The solution is running `build-script.sh` from the root of the repository, the same directory that contains the `.travis.yml` file, as `./build-scripts/build-local.sh`. Or make sure that TRAVIS_BUILD_DIR points at the root of your repository.
 
 ## Fails the execution of the sonarqube task
 The error message may include something like `Execution failed for task: ':sonarqube'`.
