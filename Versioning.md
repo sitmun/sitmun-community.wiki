@@ -46,6 +46,21 @@ The latest version published corresponds to the latest annotated commit. The cha
 
 To publish a given commit as a public versioned package, it must be tagged with a version identifier. To do this:
 
+* For Angular libraries, go to the `package.json` corresponding to the library (there may be other package.json files in the repository), and update the line with the version number. For example:
+```
+... 
+"name": "@sitmun/frontend-gui",
+"version": "0.7.0",
+...
+```
+* For Java libraries, go to the file `gradle.properties` in the root of the repository and change the line with the `sitmun_version` number. For example:
+```
+# Project version
+sitmun_version=0.7.3
+...
+```
+
+
 
     - Edit its `build.gradle` file to change the `version` attribute to `0.1.0', and build to make sure it passes all tests.
     - Create an annotated tag with `git tag -a 0.1.0 -m "Interesting tag message"`. Once created the tag, we push it with `git push origin 0.1.0` so the current commit is tagged as `0.1.0`.
