@@ -1,8 +1,8 @@
 # Guidelines for versioning applications and plugins
 
-## Plugin version identifiers
+## Plugins version identifiers
 
-Plugins will follow [Semantic Versioning 2.0.0](https://semver.org/), which is applied to systems and components with a public API. This is a good fit for plugins because they offer a public API to the other plugins and applications, and the changes in that public API may break them.
+Plugins and libraries will follow [Semantic Versioning 2.0.0](https://semver.org/), which is applied to systems and components with a public API. This is a good fit for plugins because they offer a public API to the other plugins and applications, and the changes in that public API may break them.
 
 Each version of a plugin will have an identifier with three numbers `MAJOR.MINOR.PATCH` that will increment following these rules (for more details check the [Semantic Versioning 2.0.0 specification](https://semver.org/)):
 
@@ -14,22 +14,14 @@ The numbers for MAJOR, MINOR and PATCH must be non-negative integers without lea
 
 The initial version starts with MAJOR 0, typically with `0.1.0`. It is common to have a high rate of change in versions with MAJOR 0. Version `1.0.0` defines the first public API. From there, the rate of incompatible changes (those that require changing the MAJOR) should be slower.
 
-Semantic Versioning supports to add pre-release information to the identifier, using only characters in [0-9A-Za-z], and putting them after a dash and separated by dots. For instance, `1.0.0-alpha`, `1.0.0-alpha.1` and `1.0.0-0.3.6` are all valid identifiers for pre-release versions. You can also add build metadata with the same characters and rules, but starting from a `+` right after the PATCH, or after the pre-release identifier. For instance `1.0.0-alpha+001` or `1.0.0+20180406`.
+Semantic Versioning supports to add pre-release information to the identifier, using only characters in [0-9A-Za-z], and putting them after a dash and separated by dots.
 
-For SITMUN, at least for the initial phases, we will be following a simple scheme, compatible with the conventions of Maven:
+For SITMUN we will be following a simple scheme:
 
-* We will use the scheme `MAJOR.MINOR.PATCH-SNAPSHOT` to mark versions which are not for release, and thus subject to change (in fact, in Gradle they are called changing versions). This will be used only for development. For instance, a plugin with version identifier `1.4.1-SNAPSHOT` built today, may be very different from the plugin with version identifier `1.4.1-SNAPSHOT` that was built the previous week.
-* During the development of a plugin, and if considered necessary, the numbers can be incremented following the established rules. For instance, after releasing the version `1.0.0` a bug may be found. It may be fixed working in version `1.0.1-SNAPSHOT` until everything is fine again and it is released with version identifier `1.0.1`. However, to work in a bigger set of changes the version identifier could be `2.0.0-SNAPSHOT`, and while these changes are being done the identifier can be changed to `2.0.1-SNAPSHOT`, `2.1.0-SNAPSHOT` etc. This should not be common in an agile environment oriented towards frequent releases. The objective should be publishing versions with the incremental advances being developed. The developers that depend on the plugin will have to decide if they incorporate those advances by depending on the newer versions, or of they stick to a previous one.
-* Public versions (i.e. releases) will follow the `MAJOR.MINOR.PATCH` schema. Once an artifact (e.g a JAR or WAR file) is published with a version identifier that follows that schema, it can't be changed. Any change in the artifact will require a change in the identifier (following the rules to increment version numbers described above).
+* We will use the scheme `MAJOR.MINOR.PATCH` for versioning plugins and libraries. Every time they are published as packages, they must be published with a unique version. In general terms, once published with a version, a package cannot be unpublished (or you could affect some of its users).
+* Every time that this plugin or library needs to be published as a package for others to import, there must be an increment in the version number following the established rules. For instance, after releasing the version `1.0.0` a bug may be found. It may be fixed and the result published as version `1.0.1`. To publish a bigger set of changes the version identifier could be `1.1.0`, or even `2.0.0` if the changes break compatibility with the current version. The developers that depend on the plugin will have to decide if they incorporate those advances by depending on the newer versions, or of they stick to a previous one.
 
-An example should help to understand the process:
-
-1. You create a new plugin. In its `build.gradle` file you give it a version identifier like `0.1.0-SNAPSHOT`.
-1. You work in the plugin. While you keep doing small changes, you keep the same version identifier `0.1.0-SNAPSHOT`.
-1. If you make a bigger change, you can increase MINOR so the developers that integrate that plugin know that there has been a bigger change. You can go to `0.2.0-SNAPSHOT`, then to `0.3.0-SNAPSHOT`, etc. This is not required.
-1. Once you decide that the plugin is almost ready to be released you give it the identifier `1.0.0-SNAPSHOT`.
-1. Once it has been thoroughly tested and quality checked, you give it the identifier `1.0.0`. Any further change will require a change in the version identifier. The number `1.0.0` will always identify the plugin in its present state.
-1. And when you start working in improvements or fixes, you give it a new number following the rules, for instance `1.1.0-SNAPSHOT`, and you continue with the development.
+During the development of the first prototype of SITMUN, SNAPSHOT versions following Maven conventions were used. Snapshot versions allowed to have different packages with the same version identifier, making it easier to develop different components in parallel. Now that the project has a set up a foundation, and given the current constraints in Github packages, where SNAPSHOT versions are not supported, this is not used anymore.
 
 ## Application version identifiers
 
