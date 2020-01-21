@@ -5,15 +5,13 @@
 * [Task Management](https://github.com/sitmun/community/wiki/Task-Management)
 * [Definition of Done](https://github.com/sitmun/community/wiki/Definition-of-Done)
 
-**Contributing**
-* [How to Collaborate](https://github.com/sitmun/community/wiki/how-to-collaborate)
-
 **Documentation**
 * [Architecture and API Documentation](https://github.com/sitmun/community/wiki/Architecture-and-API-Documentation)
 * [Build Process](https://github.com/sitmun/community/wiki/Build-process)
-* [How to Deploy (deprecated / to be redefined)](https://github.com/sitmun/community/wiki/how-to-deploy)
+* [How to Collaborate](https://github.com/sitmun/community/wiki/how-to-collaborate)
 * [Versioning](https://github.com/sitmun/community/wiki/Versioning)
 * [Git Workflows](https://github.com/sitmun/community/wiki/git-workflows)
+* [How to Deploy (deprecated / to be redefined)](https://github.com/sitmun/community/wiki/how-to-deploy)
 
 
 **Identity**
