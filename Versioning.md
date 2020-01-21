@@ -1,6 +1,6 @@
 # Guidelines for versioning applications and plugins
 
-## Plugins version identifiers
+## Plugins and libraries
 
 Plugins and libraries will follow [Semantic Versioning 2.0.0](https://semver.org/), which is applied to systems and components with a public API. This is a good fit for plugins because they offer a public API to the other plugins and applications, and the changes in that public API may break them.
 
@@ -23,7 +23,7 @@ For SITMUN we will be following a simple scheme:
 
 During the development of the first prototype of SITMUN, SNAPSHOT versions following Maven conventions were used. Snapshot versions allowed to have different packages with the same version identifier, making it easier to develop different components in parallel. Now that the project has a set up a foundation, and given the current constraints in Github packages, where SNAPSHOT versions are not supported, this is not used anymore.
 
-## Application version identifiers
+## Applications
 
 Giving version numbers to end-user applications can be simpler than giving them to components with public APIs, because the end-user applications are not dependencies for other software components. This is the reason why Semantic Versioning does not make much sense for them.
 
@@ -31,13 +31,11 @@ From the end-user perspective, the version number does not matter much. This is 
 
 The version number of an application is more interesting for the people in operations: system administration, monitoring, incident response, user support etc. It is also interesting for the developers, specially in circumstances where different versions are deployed simultaneously in different organizations, and there are some bugs which are specific in some of these versions. In any case, the most important thing is to have unique identifiers for the versions. These identifiers do not need to follow a complex or well-known numbering scheme.
 
-For the SITMUN applications, we propose to follow a scheme with numbers `MAJOR.MINOR.PATCH` (it is common) with the same criteria to increase each number:
+For the SITMUN applications we will follow a scheme with numbers `MAJOR.MINOR.PATCH` with the same criteria to increase each number:
 
 * MAJOR is increased when the deployment of that version may require changes in its environment, or when the final users will perceive an important change.
 * MINOR is increased when the deployment of that version should be automatic and in the same environment that the previous version, and when the final users will not perceive important changes.
 * PATCH is increased if only some bugs have been fixed and there is no need to increase the MINOR or the MAJOR.
-
-The same rules that for plugins will be followed to differentiate SNAPSHOTS and releases. For instance, version `1.0.0-SNAPSHOT`of the "SITMUN Street Map" application is a development version that can change in unforeseen ways, while version `1.0.0` is a public release, and it must not change.
 
 # How to create and update version identifiers in the Git repositories
 In every repository we will use two different strategies to identify which commits correspond to which versions.
