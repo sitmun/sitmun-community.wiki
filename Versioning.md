@@ -38,13 +38,13 @@ For the SITMUN applications we will follow a scheme with numbers `MAJOR.MINOR.PA
 * PATCH is increased if only some bugs have been fixed and there is no need to increase the MINOR or the MAJOR.
 
 # Manage versions in GitHub repositories and packages
-For now, the Git workflow in SITMUN is centralized, so every commit that needs to be shared with others goes to the master branch in the GitHub repositories, although developers may create as many branches as they want in their local Git repositories.
+So far, the Git workflow in SITMUN is centralized, so every commit that needs to be shared with others goes to the master branch in the GitHub repositories, although developers may create as many branches as they want in their local Git repositories.
 
 Release versions (i.e. versions for packages that are going to published in Github packages) will use annotated tags in GitHub (lightweight tags are supposed to be just temporary or private, so we will be using annotated tags).
 
 The latest version published corresponds to the latest annotated commit. The changes in later commits are considered to be part of the version in development. These changes are developed locally and pushed, when it makes sense, to GitHub, to the master branch.
 
-To publish a given commit as a public versioned package, it must be tagged with a version identifier. To do this:
+To publish a given commit as a public versioned package, so this is for libraries/plugins, not applications, it must be tagged with a version identifier. To do this:
 
 * For Angular libraries, go to the `package.json` corresponding to the library (there may be other package.json files in the repository), and update the line with the version number. For example:
 ```
@@ -59,16 +59,11 @@ To publish a given commit as a public versioned package, it must be tagged with 
 sitmun_version=0.7.3
 ...
 ```
+* Commit the change to the version number: For example, `git commit -a -m "Updated version number to X.Y.Z"`.
+* Create an annotated tag: `git tag -a X.Y.Z -m "Interesting tag message"`.
+* Push the tag to GitHub with `git push origin X.Y.Z`. Either you push the tag explicitly, like in the previous example, or you use `--tags` (but in the later, you may push accidentally some tags that you do not want to share).
+* The tagged push will trigger a Travis CI build that will end up, if everything goes fine, with the package published to Github packages with the new version number.
 
+If we need to do something on a specific version, it is simple: for instance, `git clone --branch 0.1.0 <REPO-URL>` will clone the repository and move `HEAD` to point to the commit tagged 0.1.0 (we will be in *detached HEAD* mode, which may be what we want, or not). If we clone the repository without choosing a branch (i.e. we will be in master), `git checkout 0.1.0` will work.
 
-
-    - Edit its `build.gradle` file to change the `version` attribute to `0.1.0', and build to make sure it passes all tests.
-    - Create an annotated tag with `git tag -a 0.1.0 -m "Interesting tag message"`. Once created the tag, we push it with `git push origin 0.1.0` so the current commit is tagged as `0.1.0`.
-    - Notice that this commit should still have a branch `0.1.0-SNAPSHOT` pointing to it. That is fine: the last snapshot commit for a given version should be the release commit for that version.
-- After tagging a release version, we will typically make new changes to the code, and some commits to master. In the first new commit after tagging a release version we must:
-    - Edit its `build.gradle` file to change the `version` attribute to, say, `0.2.0-SNAPSHOT'.
-    - Create a new snapshot branch with a new version with `git branch 0.2.0-SNAPSHOT`, and keep working in that snapshot until we want to release again.
-
-Following this procedure we can easily get the versions we want. For instance, `git clone --branch 0.1.0 <REPO-URL>` will clone the repository and move `HEAD` to point to the commit tagged 0.1.0 (we will be in *detached HEAD* mode, which may be what we want, or not). Also `git clone --branch 0.1.0-SNAPSHOT <REPO-URL>` will work, and it will leave `HEAD` pointing to the branch `0.1.0-SNAPSHOT` (so no *detached HEAD* mode here). If we clone the repository without choosing a branch (i.e. we will be in master), both `git checkout 0.1.0` and `git checkout 0.1.0-SNAPSHOT` will work (with the same difference regarding the *detached HEAD* mode).
-
-It also provides us with some flexibility to deal with some minor issues. For instance if a certain app depends on a certain plugin in its version 0.1.0-SNAPSHOT, but recent changes in the plugin break some tests in the app (e.g. depending on the master commit breaks the tests of the app), we may delay moving the 0.1.0-SNAPSHOT pointer in the plugin repository until we have fixed the tests in the app.
+In case of applications, we have not defined yet a proper release process as no applications are ready to be released yet. In any case they will not be published to Github packages (they are not libraries intended to be reused by other applications), and we will tag commits with the proper version numbers the same as for libraries/plugins.
