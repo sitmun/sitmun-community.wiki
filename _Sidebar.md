@@ -7,6 +7,7 @@
 
 **Documentation**
 * [Architecture and API Documentation](https://github.com/sitmun/community/wiki/Architecture-and-API-Documentation)
+* [Data Model](https://github.com/sitmun/community/wiki/Data-model)
 * [Build Process](https://github.com/sitmun/community/wiki/Build-process)
 * [How to Contribute](https://github.com/sitmun/community/wiki/How-to-Contribute)
 * [Versioning](https://github.com/sitmun/community/wiki/Versioning)
