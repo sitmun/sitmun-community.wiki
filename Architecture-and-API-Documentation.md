@@ -15,6 +15,8 @@ The back-end requires a relational database as the third tier (PostgreSQL, Oracl
 ### Proxy (planned)
 The back-end will include a proxy in order to provide access to password-protected, Intranet-only and other Web Map Services that are not openly available on the Internet and thus not immediately accessible from the end-user applications. This proxy will also facilitate access to services without proper CORS configuration, non-HTTPS services, and possibly other cases too. The proxy may also be used for accessing other kinds of resources, not only Web Map Services.
 
+The diagram suggests that it is deployed along with the rest of the backend core, accessing directly the same model component. However it will be designed in a way that makes it easy to deploy it separately because it is expected that it will need to support a higher load (i.e. many more requests) than the rest of the backend.
+
 ## Front-end
 SITMUN applications are web applications developed with the Angular framework. Two scoped Angular libraries are provided to facilitate their development: 
 
