@@ -42,7 +42,7 @@ Some repositories use only Java (e.g. the backend-core), others use only Node.js
 
 * Java 1.8 (required both by the code of the application and by the version currently in use of the Gradle Wrapper).
 * Node.js 8+.
-* Npm (should be installed when you install Node.js).
+* Npm.
 
 You also need the Git client.
 
