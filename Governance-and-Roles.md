@@ -28,5 +28,7 @@ Nexus Geographics:
 - [LIGIT – Universitat Autònoma de Barcelona](https://www.uab.cat)
 - [USIG – Universitat de les Illes Balears](https://www.uib.cat)
 
+Contact information at: <http://www.sitmun.org>
+
 # Governance
 As this project (the open source SITMUN software) is born under an existing organization, the SITMUN network, some governance roles and activities are inherited from those of that network. As the project evolves, it is possible that the governance of the software project will diverge from that of the network.
