@@ -15,9 +15,9 @@ Nexus Geographics:
 * Rodolfo Rioja <rodolfo@geoslab.com>. Tel: +34 976 065 152. Skype: geoslab
 
 ## Members of the SITMUN network
-### [Associação de Municípios da Terra Quente Transmontana](https://www.amtqt.pt)
-### [Consell Insular d’Eivissa](http://www.conselldeivissa.es)
-### [Consell Insular de Mallorca](https://www.conselldemallorca.cat)
+# [Associação de Municípios da Terra Quente Transmontana](https://www.amtqt.pt)
+#[Consell Insular d’Eivissa](http://www.conselldeivissa.es)
+## [Consell Insular de Mallorca](https://www.conselldemallorca.cat)
 ### [Consell Insular de Menorca](http://www.cime.es)
 ### [Consorci de Tecnologies de la Informació i de les Comunicacions de Mallorca](https://ticmallorca.net/ca)
 ### [Département des Pyrénées-Orientales](https://www.ledepartement66.fr)
