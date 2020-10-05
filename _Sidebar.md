@@ -4,6 +4,7 @@
 * [[Agile Process]]
 * [Task Management](https://github.com/sitmun/community/wiki/Task-Management)
 * [Definition of Done](https://github.com/sitmun/community/wiki/Definition-of-Done)
+* [Meetings](https://github.com/sitmun/community/wiki/Meetings)
 
 **Documentation**
 * [Architecture and API Documentation](https://github.com/sitmun/community/wiki/Architecture-and-API-Documentation)
