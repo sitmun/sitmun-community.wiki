@@ -17,6 +17,8 @@ You can find the logotype and the isotope in different formats in the code tab o
 ![Isotip negative](https://github.com/sitmun/community/blob/master/Isotip%20SITMUN/PNG/07.negre-negatiu-400x400.png)
 ![Round isotipe](https://github.com/sitmun/community/blob/master/Isotip%20SITMUN/PNG/04.principal-cercle-400x400.png)
 ![Round isotipe negative](https://github.com/sitmun/community/blob/master/Isotip%20SITMUN/PNG/08.negre-cercle-400x400.png)
+
+.
 ![Isotip positive](https://github.com/sitmun/community/blob/master/Isotip%20SITMUN/PNG/01.principal-normal-28x28.png)
 ![Isotip positive](https://github.com/sitmun/community/blob/master/Isotip%20SITMUN/PNG/05.negre-28x28.png)
 ![Isotip negative](https://github.com/sitmun/community/blob/master/Isotip%20SITMUN/PNG/03.principal-negatiu-28x28.png)
