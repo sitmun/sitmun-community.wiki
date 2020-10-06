@@ -2,7 +2,7 @@
 ## Technical Steering committee
 - Miquel Latorre <mlatorre@diputaciolleida.cat> - Diputació de Lleida.
 - Marc Rosés <cartografia@cime.es> - SILME.
-- Fina Saez <sitmun@diba.cat> - Diputació de Barcelona.
+- Fina Saez <saezbj@diba.cat>, Montse Marco <marcosm@diba.cat> and Marta Codinachs <codinachssm@diba.cat> - Diputació de Barcelona.
 - Ricard Cots <cartografia@cime.es> - Consell Insular de Menorca. **Main contact point for functional requirements**.
 - Rubén Béjar <rbejar@unizar.es> and Francisco Javier Lopez Pellicer <fjlopez@unizar.es> - Universidad Zaragoza. **Main contact points for technical requirements**.
 
