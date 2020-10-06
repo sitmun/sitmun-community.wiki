@@ -5,3 +5,5 @@ For information about the logo guidelines, please refer to te [corporate identit
 You can find the logotype and the isotope in different formats in the code tab of sitmun community.
 ![Horitzontal positive logo](https://github.com/sitmun/community/blob/master/logotip%20SITMUN%20JPG/horitzontal/01.principal-horit-normal.jpg)
 ![Horitzontal negative logo](https://github.com/sitmun/community/blob/master/logotip%20SITMUN%20JPG/horitzontal/02.principal-horit-negatiu.jpg)
+![Vertical positive logo](https://github.com/sitmun/community/blob/master/logotip%20SITMUN%20JPG/vertical/01.principal-vert-normal.jpg)
+![Vertical negative logo](https://github.com/sitmun/community/blob/master/logotip%20SITMUN%20JPG/vertical/02.principal-vert-negatiu.jpg)
