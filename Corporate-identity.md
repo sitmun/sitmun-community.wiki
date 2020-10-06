@@ -7,3 +7,5 @@ You can find the logotype and the isotope in different formats in the code tab o
 ![Horitzontal negative logo](https://github.com/sitmun/community/blob/master/logotip%20SITMUN%20JPG/horitzontal/02.principal-horit-negatiu.jpg)
 ![Vertical positive logo](https://github.com/sitmun/community/blob/master/logotip%20SITMUN%20JPG/vertical/01.principal-vert-normal.jpg)
 ![Vertical negative logo](https://github.com/sitmun/community/blob/master/logotip%20SITMUN%20JPG/vertical/02.principal-vert-negatiu.jpg)
+![Horitzontal black logo](https://github.com/sitmun/community/blob/master/logotip%20SITMUN%20JPG/horitzontal/03.negre-horit.jpg)
+![Horitzontal black logo](https://github.com/sitmun/community/blob/master/logotip%20SITMUN%20JPG/horitzontal/04.negre-horit-negatiu.jpg)
