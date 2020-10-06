@@ -7,7 +7,7 @@
 - Rubén Béjar <rbejar@unizar.es> and Francisco Javier Lopez Pellicer <fjlopez@unizar.es> - Universidad Zaragoza. **Main contact points for technical requirements**.
 
 ## Contributors
-Nexus Geographics:
+[Nexus Geographics](https://www.nexusgeographics.com):
 * Francesc Varela <fvarela@nexusgeographics.com>.
 
 [GeoSLab](http://www.geoslab.com/en):
