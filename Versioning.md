@@ -62,7 +62,7 @@ sitmun_version=0.7.3
 * Commit the change to the version number: For example, `git commit -a -m "Updated version number to X.Y.Z"`.
 * Create an annotated tag: `git tag -a X.Y.Z -m "Interesting tag message"`.
 * Push the tag to GitHub with `git push origin X.Y.Z`. Either you push the tag explicitly, like in the previous example, or you use `--tags` (but in the later, you may push accidentally some tags that you do not want to share).
-* The tagged push will trigger a Travis CI build that will end up, if everything goes fine, with the package published to Github packages with the new version number.
+* The tagged push will trigger a CI build that will end up, if everything goes fine, with the package published to Github packages with the new version number.
 
 If we need to do something on a specific version, it is simple: for instance, `git clone --branch 0.1.0 <REPO-URL>` will clone the repository and move `HEAD` to point to the commit tagged 0.1.0 (we will be in *detached HEAD* mode, which may be what we want, or not). If we clone the repository without choosing a branch (i.e. we will be in master), `git checkout 0.1.0` will work.
 
