@@ -1,5 +1,4 @@
 **Project management**
-* [Contact Information](https://github.com/sitmun/community/wiki/Contact-Information-and-Communications)
 * [Governance and Roles](https://github.com/sitmun/community/wiki/governance-and-roles)
 * [[Agile Process]]
 * [Task Management](https://github.com/sitmun/community/wiki/Task-Management)
