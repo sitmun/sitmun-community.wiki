@@ -1,8 +1,3 @@
-## Welcome
+Esta wiki solía contener la documentación técnica y de gestión sobre el proyecto SITMUN.
 
-This wiki includes information about the organization of the SITMUN project which is not specific to any plugin or application.
-
-Please refer to the sidebar (on the right) for details.
-
-Except where otherwise noted, content on this site is licensed under a [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/).
-
+Toda esta documentación está ahora disponible en <https://sitmun.github.io>.
