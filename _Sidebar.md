@@ -1,9 +1,3 @@
-**Project management**
-* [Governance and Roles](https://github.com/sitmun/community/wiki/governance-and-roles)
-* [[Agile Process]]
-* [Task Management](https://github.com/sitmun/community/wiki/Task-Management)
-* [Definition of Done](https://github.com/sitmun/community/wiki/Definition-of-Done)
-
 **Documentation**
 * [Architecture and API Documentation](https://github.com/sitmun/community/wiki/Architecture-and-API-Documentation)
 * [Data Model](https://github.com/sitmun/community/wiki/Data-model)
