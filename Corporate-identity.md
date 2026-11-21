@@ -1,3 +1,5 @@
+> **Archived.** This page is no longer maintained; it only points to the documentation site.
+
 The SITMUN corporate identity (logotype, isotype and the corporate identity manual) is now on the documentation site:
 <https://sitmun.github.io/que-es-sitmun/red-sitmun/identidad-corporativa/>.
 
