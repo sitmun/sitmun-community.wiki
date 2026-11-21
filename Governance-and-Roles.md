@@ -1,3 +1,5 @@
+> **Archived.** This page shows an earlier composition of the SITMUN network's bodies and is no longer maintained. The current governing bodies are at <https://sitmun.github.io/que-es-sitmun/red-sitmun/contacto/>.
+
 # People and roles
 ## Technical Steering committee
 - Miquel Latorre <mlatorre@diputaciolleida.cat> - Diputació de Lleida.
