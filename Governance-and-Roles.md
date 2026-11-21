@@ -1,4 +1,6 @@
 > **Archived.** This page shows an earlier composition of the SITMUN network's bodies and is no longer maintained. The current governing bodies are at <https://sitmun.github.io/que-es-sitmun/red-sitmun/contacto/>.
+>
+> **Archivado.** Esta página muestra una composición anterior de los órganos de la Red SITMUN y ya no se mantiene. Los órganos de gobierno actuales están en <https://sitmun.github.io/que-es-sitmun/red-sitmun/contacto/>.
 
 # People and roles
 ## Technical Steering committee

@@ -1,4 +1,4 @@
-**Archived wiki**
+**Archived wiki / Wiki archivada**
 
 * [Home](https://github.com/sitmun/sitmun-community/wiki)
 * [Corporate identity](https://github.com/sitmun/sitmun-community/wiki/Corporate-identity)
